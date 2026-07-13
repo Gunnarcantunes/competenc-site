@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Competenc — Workspace de IA para Criadores de Conteúdo</title>
+<meta name="description" content="Hub com 42 ferramentas de IA, projetos, calendário editorial, agentes no-code e cursos com certificado digital. O workspace de IA para YouTubers e criadores do Brasil.">
+<meta name="keywords" content="workspace IA, ferramentas de IA, criadores de conteúdo, YouTubers, automação, agentes IA, cursor AI, GPT-4o Brasil">
+<meta name="author" content="Competenc">
+<meta name="robots" content="index, follow">
+<!-- Open Graph -->
+<meta property="og:title" content="Competenc — Workspace de IA para Criadores">
+<meta property="og:description" content="42 ferramentas de IA, workspace de projetos, cursos com certificado digital. Mais de R$490/mês em assinaturas separadas por apenas R$97/mês.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://competenc.com.br">
+<meta property="og:image" content="https://competenc.com.br/og-image.jpg">
+<meta property="og:locale" content="pt_BR">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Competenc — Workspace de IA para Criadores">
+<meta name="twitter:description" content="42 ferramentas de IA num único workspace para criadores do Brasil.">
+<meta name="twitter:image" content="https://competenc.com.br/og-image.jpg">
+<!-- Schema JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Competenc",
+  "description":"Workspace de IA para criadores de conteúdo com 42 ferramentas integradas",
+  "applicationCategory":"BusinessApplication",
+  "operatingSystem":"Web",
+  "offers":[
+    {"@type":"Offer","name":"Starter","price":"0","priceCurrency":"BRL"},
+    {"@type":"Offer","name":"Creator Pro","price":"97","priceCurrency":"BRL","billingPeriod":"P1M"},
+    {"@type":"Offer","name":"Business","price":"797","priceCurrency":"BRL","billingPeriod":"P1M"}
+  ],
+  "url":"https://competenc.com.br",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"248"}
+}
+</script>
+<!-- Google Tag Manager placeholder -->
+<script>/* GTM-XXXXXXX — adicionar código GTM aqui */</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0D0D1A;--bg2:#1A1A2E;--bg3:#22223A;--sf:#282840;--bd:#33334F;--bd2:#40405F;--pu:#6B4CE0;--pu2:#8B6FE3;--pu3:#AB97E7;--cy:#00D4FF;--gn:#00A67E;--am:#F5A623;--rd:#F5455A;--tx:#F0F0FA;--mt:#8B8FAE;--mt2:#6B6F8E;--fd:'Syne',sans-serif;--fb:'Inter',sans-serif}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--tx);font-family:var(--fb);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--bd2);border-radius:3px}
+/* ── COOKIE BANNER ── */
+#cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:3000;background:var(--bg2);border-top:1px solid var(--bd);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;box-shadow:0 -4px 24px rgba(0,0,0,.4)}
+#cookie-banner p{font-size:.78rem;color:var(--mt);max-width:700px;line-height:1.5}
+#cookie-banner p a{color:var(--pu2);text-decoration:underline}
+.cookie-btns{display:flex;gap:.65rem;flex-shrink:0}
+.btn-cookie-ok{background:var(--pu);border:none;border-radius:8px;padding:.52rem 1.25rem;color:#fff;font-size:.82rem;font-weight:600;cursor:pointer}
+.btn-cookie-ok:hover{opacity:.87}
+.btn-cookie-no{background:transparent;border:1px solid var(--bd);border-radius:8px;padding:.52rem 1rem;color:var(--mt);font-size:.82rem;cursor:pointer}
+.btn-cookie-no:hover{border-color:var(--pu);color:var(--tx)}
+/* ── WHATSAPP BTN ── */
+#wabtn{position:fixed;bottom:90px;right:24px;z-index:900;width:56px;height:56px;border-radius:50%;background:#25D366;box-shadow:0 4px 20px rgba(37,211,102,.4);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s;border:none;text-decoration:none}
+#wabtn:hover{transform:scale(1.1)}
+#wabtn svg{width:28px;height:28px;fill:#fff}
+.wa-tooltip{position:absolute;right:66px;background:var(--bg2);border:1px solid var(--bd);border-radius:8px;padding:.38rem .75rem;font-size:.76rem;color:var(--tx);white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s}
+#wabtn:hover .wa-tooltip{opacity:1}
+/* ── LEAD POP-UP ── */
+#lead-popup{display:none;position:fixed;inset:0;z-index:2500;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:1rem}
+#lead-popup.show{display:flex}
+.lp-box{background:var(--bg2);border:1px solid var(--bd);border-radius:20px;padding:2.5rem;max-width:480px;width:100%;text-align:center;position:relative}
+.lp-close{position:absolute;top:.85rem;right:.85rem;background:var(--sf);border:none;border-radius:7px;width:28px;height:28px;color:var(--mt);cursor:pointer;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+.lp-close:hover{color:var(--tx)}
+.lp-badge{display:inline-block;background:rgba(0,166,126,.12);border:1px solid rgba(0,166,126,.25);border-radius:100px;padding:.22rem .85rem;font-size:.72rem;color:var(--gn);font-weight:600;margin-bottom:1rem}
+.lp-box h2{font-family:var(--fd);font-weight:800;font-size:1.5rem;line-height:1.1;letter-spacing:-.5px;margin-bottom:.65rem}
+.lp-box p{font-size:.85rem;color:var(--mt);margin-bottom:1.5rem;line-height:1.6}
+.lp-input{width:100%;background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:.7rem 1rem;color:var(--tx);font-size:.9rem;font-family:var(--fb);margin-bottom:.75rem}
+.lp-input:focus{outline:none;border-color:var(--pu)}
+.lp-btn{width:100%;background:var(--pu);border:none;border-radius:10px;padding:.85rem;color:#fff;font-size:.95rem;font-weight:700;cursor:pointer;transition:all .2s}
+.lp-btn:hover{opacity:.87;transform:translateY(-1px)}
+.lp-skip{font-size:.72rem;color:var(--mt2);cursor:pointer;margin-top:.75rem;display:block}
+.lp-skip:hover{color:var(--mt)}
+/* ── NAVBAR ── */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:68px;background:rgba(7,8,15,.93);backdrop-filter:blur(18px);border-bottom:1px solid var(--bd);transition:box-shadow .3s}
+#nav.sc{box-shadow:0 4px 32px rgba(0,0,0,.45)}
+.ni{max-width:1280px;margin:0 auto;height:100%;display:flex;align-items:center;padding:0 2rem;gap:1.5rem}
+.nlogo{display:flex;align-items:center;gap:.6rem;cursor:pointer;flex-shrink:0}
+.lm{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--pu),var(--cy));display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:1.05rem;color:#fff;flex-shrink:0}
+.lt{font-family:var(--fd);font-weight:800;font-size:1.2rem;letter-spacing:-.5px}.lt span{color:var(--pu2)}
+.nlinks{display:flex;gap:.1rem;margin:0 auto}
+.nl{padding:.42rem .82rem;border-radius:8px;font-size:.865rem;color:var(--mt);cursor:pointer;transition:all .15s;position:relative}
+.nl:hover{color:var(--tx);background:rgba(255,255,255,.04)}
+.nl.hdd::after{content:'▾';font-size:.58rem;margin-left:.3rem;opacity:.6}
+.dd{position:absolute;top:calc(100% + 8px);left:0;background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:.45rem;min-width:215px;opacity:0;pointer-events:none;transform:translateY(-6px);transition:opacity .2s,transform .2s;z-index:200}
+.nl:hover .dd{opacity:1;pointer-events:all;transform:translateY(0)}
+.ddi{display:block;padding:.5rem .72rem;border-radius:8px;font-size:.8rem;color:var(--mt);transition:all .15s}
+.ddi:hover{background:var(--sf);color:var(--tx)}
+.nact{display:flex;gap:.6rem;align-items:center;flex-shrink:0}
+.bng{padding:.45rem .95rem;border-radius:8px;font-size:.83rem;color:var(--mt);border:1px solid transparent;background:none;cursor:pointer;transition:all .15s}
+.bng:hover{color:var(--tx);border-color:var(--bd)}
+.bnc{padding:.45rem 1.15rem;border-radius:8px;background:var(--pu);color:#fff;font-size:.83rem;font-weight:600;border:none;cursor:pointer;transition:all .2s}
+.bnc:hover{opacity:.87;transform:translateY(-1px)}
+.hbg{display:none;flex-direction:column;gap:4px;cursor:pointer;padding:6px}
+.hbg span{width:22px;height:2px;background:var(--mt);border-radius:2px}
+.mnav{display:none;position:fixed;top:68px;left:0;right:0;bottom:0;background:var(--bg);z-index:999;overflow-y:auto;padding:1.5rem;flex-direction:column;gap:.45rem}
+.mnav.op{display:flex}
+.mnl{padding:.8rem 1rem;border-radius:10px;font-size:.95rem;color:var(--mt);cursor:pointer}
+.mnl:hover{background:var(--sf);color:var(--tx)}
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8rem 2rem 5rem;position:relative;overflow:hidden}
+.orb{position:absolute;border-radius:50%;pointer-events:none}
+.o1{top:-20%;left:-10%;width:700px;height:700px;background:radial-gradient(circle,rgba(107,76,224,.15),transparent 65%)}
+.o2{bottom:-20%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(0,212,255,.1),transparent 65%)}
+.hgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.heb{display:inline-flex;align-items:center;gap:.6rem;background:rgba(107,76,224,.12);border:1px solid rgba(107,76,224,.3);border-radius:100px;padding:.38rem 1.05rem;font-size:.78rem;color:var(--pu3);margin-bottom:2rem;position:relative;z-index:1}
+.ldot{width:7px;height:7px;border-radius:50%;background:var(--gn);animation:lp 2s infinite}
+@keyframes lp{0%,100%{box-shadow:0 0 0 0 rgba(0,166,126,.4)}50%{box-shadow:0 0 0 5px rgba(0,166,126,0)}}
+.hero h1{font-family:var(--fd);font-weight:800;font-size:clamp(2.8rem,6.5vw,4.9rem);line-height:1.02;letter-spacing:-2.5px;margin-bottom:1.7rem;max-width:880px;position:relative;z-index:1}
+.gr{background:linear-gradient(90deg,var(--pu2),var(--cy) 55%,var(--gn));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hsub{font-size:clamp(.98rem,2vw,1.18rem);color:var(--mt);max-width:600px;margin:0 auto 2.5rem;line-height:1.7;position:relative;z-index:1}
+.hbtns{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;position:relative;z-index:1}
+.bhp{background:var(--pu);color:#fff;padding:1rem 2.25rem;border-radius:12px;font-weight:700;font-size:1rem;border:none;cursor:pointer;transition:all .2s}
+.bhp:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(107,76,224,.45)}
+.bhg{background:rgba(255,255,255,.05);border:1px solid var(--bd2);color:var(--tx);padding:1rem 2rem;border-radius:12px;font-size:1rem;cursor:pointer;transition:all .2s}
+.bhg:hover{background:rgba(255,255,255,.09);border-color:var(--pu)}
+/* SOCIAL PROOF COUNTER */
+.social-proof{display:flex;align-items:center;gap:.85rem;justify-content:center;margin-top:2rem;position:relative;z-index:1}
+.sp-avatars{display:flex}
+.sp-av{width:32px;height:32px;border-radius:50%;border:2px solid var(--bg);background:linear-gradient(135deg,var(--pu),var(--cy));display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;margin-left:-8px}
+.sp-av:first-child{margin-left:0}
+.sp-text{font-size:.8rem;color:var(--mt)}
+.sp-text strong{color:var(--tx)}
+/* WORKSPACE PREVIEW */
+.hwp{position:relative;z-index:1;margin-top:3.5rem;max-width:880px;width:100%;background:var(--bg2);border:1px solid var(--bd);border-radius:20px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.4)}
+.hwp-bar{background:var(--bg3);border-bottom:1px solid var(--bd);padding:.58rem 1rem;display:flex;align-items:center;gap:.45rem}
+.hwp-dot{width:10px;height:10px;border-radius:50%}
+.hwp-url{flex:1;background:var(--sf);border-radius:6px;padding:.22rem .7rem;font-size:.7rem;color:var(--mt);text-align:center;margin:0 .45rem}
+.hwp-body{display:grid;grid-template-columns:188px 1fr;min-height:265px}
+.hwp-sb{background:var(--bg3);border-right:1px solid var(--bd);padding:.82rem}
+.hwp-sb-t{font-size:.58rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mt2);margin-bottom:.52rem}
+.hwp-sb-i{display:flex;align-items:center;gap:.38rem;padding:.36rem .5rem;border-radius:7px;font-size:.68rem;color:var(--mt);margin-bottom:.2rem;cursor:pointer}
+.hwp-sb-i:hover,.hwp-sb-i.a{background:rgba(107,76,224,.12);color:var(--pu2)}
+.hwp-main{padding:.95rem}
+.hwp-mt{font-family:var(--fd);font-weight:700;font-size:.85rem;margin-bottom:.75rem}
+.hwp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.52rem}
+.hwp-card{background:var(--sf);border:1px solid var(--bd);border-radius:9px;padding:.68rem}
+.hwp-ci{font-size:.9rem;margin-bottom:.25rem}
+.hwp-cn{font-size:.68rem;font-weight:600;margin-bottom:.12rem}
+.hwp-cs{font-size:.6rem;color:var(--mt)}
+.hwp-cal{margin-top:.68rem;background:var(--sf);border:1px solid var(--bd);border-radius:9px;padding:.68rem}
+.hwp-cal-h{display:flex;justify-content:space-between;align-items:center;font-size:.68rem;margin-bottom:.52rem}
+.hwp-cal-d{display:grid;grid-template-columns:repeat(7,1fr);gap:.2rem}
+.hwp-cal-day{text-align:center;font-size:.58rem;color:var(--mt);padding:.15rem}
+.hwp-cal-c{text-align:center;font-size:.6rem;padding:.22rem .1rem;border-radius:4px}
+.hwp-cal-c.h{background:rgba(107,76,224,.15);color:var(--pu2)}.hwp-cal-c.t{background:var(--pu);color:#fff}
+/* ── FLAGSHIP MODULES ── */
+.flag-sec{padding:5rem 0}
+.flag-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.75rem;margin-top:3rem}
+.flag-card{position:relative;background:rgba(26,26,46,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:2.2rem;overflow:hidden;transition:border-color .25s,transform .25s}
+.flag-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--pu),var(--cy),transparent)}
+.flag-card:hover{border-color:rgba(255,255,255,.16);transform:translateY(-4px)}
+.flag-ico{width:52px;height:52px;border-radius:14px;background:rgba(107,76,224,.15);border:1px solid rgba(107,76,224,.3);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.3rem}
+.flag-title{font-family:var(--fd);font-weight:800;font-size:1.35rem;margin-bottom:.55rem;letter-spacing:-.5px}
+.flag-desc{font-size:.92rem;color:var(--mt);line-height:1.6;margin-bottom:1.5rem}
+.flag-metrics{display:flex;flex-direction:column;gap:.65rem;margin-bottom:1.6rem}
+.flag-metric{display:flex;align-items:center;gap:.7rem;background:rgba(255,255,255,.03);border:1px solid var(--bd);border-radius:12px;padding:.75rem .95rem}
+.flag-metric-ico{font-size:1rem;flex-shrink:0}
+.flag-metric-lbl{font-size:.68rem;color:var(--mt2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.15rem}
+.flag-metric-val{font-family:var(--fd);font-weight:700;font-size:.95rem;color:var(--gn)}
+.flag-summary{background:rgba(0,0,0,.2);border:1px solid var(--bd);border-radius:14px;padding:1.1rem 1.2rem;margin-bottom:1.6rem}
+.flag-summary-hdr{display:flex;align-items:center;gap:.5rem;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mt2);margin-bottom:.7rem}
+.flag-summary-dot{width:7px;height:7px;border-radius:50%;background:var(--gn)}
+.flag-summary-txt{font-size:.85rem;color:var(--tx);line-height:1.65}
+.flag-summary-txt strong{color:var(--cy)}
+.flag-btn{background:transparent;border:1px solid var(--bd2);color:var(--tx);padding:.78rem 1.5rem;border-radius:12px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.5rem}
+.flag-btn:hover{background:rgba(107,76,224,.12);border-color:var(--pu);color:var(--pu2)}
+@media(max-width:640px){.flag-grid{grid-template-columns:1fr}}
+/* ── FERRAMENTAS: CARROSSEL ── */
+.tcarousel-wrap{margin-top:2.5rem}
+.tc-cathdr{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.2rem;padding:0 .25rem}
+.tc-cathdr span:first-child{font-family:var(--fd);font-weight:700;font-size:1.05rem;color:var(--tx)}
+.tc-catcount{font-size:.75rem;color:var(--mt2)}
+.tcarousel{display:flex;align-items:center;gap:1rem}
+.tc-arrow{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--sf);border:1px solid var(--bd);color:var(--tx);font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;line-height:1}
+.tc-arrow:hover{border-color:var(--pu);color:var(--pu2);background:rgba(107,76,224,.1)}
+.tc-arrow:disabled{opacity:.3;cursor:default;pointer-events:none}
+.tc-viewport{flex:1;overflow:hidden}
+.tc-track{display:flex;transition:transform .45s cubic-bezier(.65,0,.35,1)}
+.tc-page{flex:0 0 100%;display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:center;padding:.35rem}
+.tool-card{position:relative;flex:1 1 300px;max-width:360px;background:var(--bg);border:1px solid var(--bd);border-radius:18px;padding:1.6rem;transition:border-color .2s,transform .2s;display:flex;flex-direction:column}
+.tool-card:hover{border-color:var(--bd2);transform:translateY(-3px)}
+.tool-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.9rem}
+.tool-tag{font-size:.66rem;font-weight:600;padding:.22rem .62rem;border-radius:100px;background:var(--sf);border:1px solid var(--bd);color:var(--mt)}
+.tool-tag.ia{background:rgba(107,76,224,.15);border-color:rgba(107,76,224,.3);color:var(--pu2)}
+.tool-name{font-family:var(--fd);font-weight:700;font-size:1.05rem;margin-bottom:.5rem}
+.tool-desc{font-size:.82rem;color:var(--mt);line-height:1.55;margin-bottom:1.3rem;flex:1}
+.tool-btns{display:flex;gap:.6rem}
+.tool-btn-solid{flex:1;background:var(--pu);color:#fff;border:none;border-radius:10px;padding:.62rem;font-size:.78rem;font-weight:600;cursor:pointer;transition:opacity .2s}
+.tool-btn-solid:hover{opacity:.87}
+.tool-btn-ghost{flex:1;background:transparent;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:.62rem;font-size:.78rem;font-weight:600;cursor:pointer;transition:all .2s}
+.tool-btn-ghost:hover{border-color:var(--pu);color:var(--pu2)}
+.tool-plan{position:absolute;top:-9px;right:14px;font-size:.6rem;font-weight:700;padding:.16rem .55rem;border-radius:100px;letter-spacing:.02em}
+.tool-plan.starter{background:var(--bg2);border:1px solid var(--bd2);color:var(--mt)}
+.tool-plan.casual{background:rgba(0,166,126,.15);border:1px solid rgba(0,166,126,.35);color:var(--gn)}
+.tool-plan.pro{background:rgba(107,76,224,.18);border:1px solid rgba(107,76,224,.4);color:var(--pu2)}
+.tool-plan.business{background:rgba(245,166,35,.15);border:1px solid rgba(245,166,35,.4);color:var(--am)}
+.tc-dots{display:flex;gap:.5rem;justify-content:center;margin-top:1.8rem}
+.tc-dot{width:9px;height:9px;border-radius:50%;background:var(--bd2);border:none;cursor:pointer;padding:0;transition:all .2s}
+.tc-dot.act{background:var(--pu);width:22px;border-radius:5px}
+.tool-cta-card{flex:1 1 100%;max-width:640px;background:linear-gradient(135deg,rgba(107,76,224,.22),rgba(0,212,255,.14));border:1px solid rgba(107,76,224,.4);border-radius:22px;padding:2.8rem 2.4rem;text-align:center}
+.tool-cta-card h3{font-family:var(--fd);font-weight:800;font-size:1.4rem;margin-bottom:.7rem;letter-spacing:-.5px}
+.tool-cta-card p{color:var(--mt);font-size:.9rem;margin-bottom:1.6rem}
+.tool-cta-btn{display:inline-block;background:var(--pu);color:#fff;padding:.85rem 1.9rem;border-radius:12px;font-weight:700;font-size:.9rem;text-decoration:none;transition:all .2s}
+.tool-cta-btn:hover{opacity:.88;transform:translateY(-2px)}
+@media(max-width:640px){.tc-arrow{display:none}}
+/* ── COMMONS ── */
+.sw{max-width:1200px;margin:0 auto;padding:0 2rem}
+.sec{padding:6rem 0}
+.eye{font-size:.7rem;text-transform:uppercase;letter-spacing:.15em;color:var(--pu2);font-weight:600;margin-bottom:.8rem}
+.stitle{font-family:var(--fd);font-weight:800;font-size:clamp(1.85rem,3.5vw,2.85rem);line-height:1.08;letter-spacing:-1px;margin-bottom:1rem}
+.ssub{color:var(--mt);line-height:1.7;max-width:520px}
+.shdr{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.tc{text-align:center}.mb3{margin-bottom:1.5rem}.mb4{margin-bottom:2rem}.mt3{margin-top:1.5rem}.mt4{margin-top:2rem}
+/* ── TRUST ── */
+.trust{padding:2.5rem 2rem;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:var(--bg2);text-align:center}
+.trust p{font-size:.7rem;text-transform:uppercase;letter-spacing:.15em;color:var(--mt2);margin-bottom:1.4rem}
+.tlogos{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;align-items:center}
+.tpill{font-family:var(--fd);font-weight:700;font-size:.82rem;color:var(--mt2);border:1px solid var(--bd);border-radius:8px;padding:.32rem .75rem}
+/* ── STATS COUNTER ── */
+.stats-sec{background:var(--bg2);padding:4rem 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:900px;margin:0 auto}
+.stat-item{text-align:center;padding:1.5rem;border-right:1px solid var(--bd)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:var(--fd);font-weight:800;font-size:2.5rem;line-height:1;margin-bottom:.3rem}
+.stat-lbl{font-size:.78rem;color:var(--mt)}
+/* ── HOW IT WORKS ── */
+.how-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:3rem}
+.how-step{background:var(--bg2);border:1px solid var(--bd);border-radius:16px;padding:1.75rem;position:relative;text-align:center}
+.how-num{width:36px;height:36px;border-radius:50%;background:rgba(107,76,224,.15);border:1px solid rgba(107,76,224,.3);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:.9rem;color:var(--pu2);margin:0 auto 1rem}
+.how-ico{font-size:1.75rem;margin-bottom:.75rem}
+.how-title{font-family:var(--fd);font-weight:700;font-size:.95rem;margin-bottom:.45rem}
+.how-desc{font-size:.82rem;color:var(--mt);line-height:1.6}
+/* ── AI NUMBERS ── */
+.abig{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+.abc{background:var(--bg2);border:1px solid var(--bd);border-radius:20px;padding:2.2rem 1.8rem;text-align:center;flex:1;min-width:185px;max-width:255px;position:relative;overflow:hidden}
+.abc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+.abc.p::before{background:linear-gradient(90deg,transparent,var(--pu),transparent)}
+.abc.c::before{background:linear-gradient(90deg,transparent,var(--cy),transparent)}
+.abc.g::before{background:linear-gradient(90deg,transparent,var(--gn),transparent)}
+.abc.a::before{background:linear-gradient(90deg,transparent,var(--am),transparent)}
+.anum{font-family:var(--fd);font-weight:800;font-size:3.75rem;line-height:1;letter-spacing:-3px}
+.cp{color:var(--pu2)}.cc{color:var(--cy)}.cg{color:var(--gn)}.ca{color:var(--am)}
+.albl{font-size:.83rem;color:var(--mt);margin-top:.5rem}.asub{font-size:.72rem;color:var(--mt2);margin-top:.2rem}
+.cpills{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.cpp{padding:.3rem .75rem;border-radius:100px;font-size:.72rem;cursor:pointer;border:1px solid var(--bd);color:var(--mt);transition:all .2s;background:transparent}
+.cpp.act,.cpp:hover{background:var(--pu);border-color:var(--pu);color:#fff}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.65rem}
+.tchip{background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:.68rem;display:flex;align-items:center;gap:.58rem;font-size:.79rem;transition:border-color .2s,transform .2s}
+.tchip:hover{border-color:var(--pu);transform:translateY(-2px)}
+.combo-strip{background:linear-gradient(135deg,rgba(107,76,224,.1),rgba(0,212,255,.06));border:1px solid rgba(107,76,224,.25);border-radius:20px;padding:2rem;margin-top:2.5rem}
+.combo-hdr{text-align:center;margin-bottom:1.5rem}
+.combo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.combo-card{background:var(--bg);border:1px solid var(--bd2);border-radius:14px;padding:1.2rem}
+.combo-name{font-weight:700;font-size:.86rem;margin-bottom:.4rem;color:var(--pu2)}
+.combo-includes{font-size:.74rem;color:var(--mt);line-height:1.55;margin-bottom:.85rem}
+.combo-price{display:flex;align-items:baseline;gap:.45rem}
+.combo-new{font-family:var(--fd);font-weight:800;font-size:1.15rem;color:var(--gn)}
+.combo-old{font-size:.76rem;color:var(--mt2);text-decoration:line-through}
+.nichado-strip{background:linear-gradient(135deg,rgba(0,166,126,.08),rgba(107,76,224,.06));border:1px solid rgba(0,166,126,.22);border-radius:20px;padding:2rem;margin-top:1.5rem}
+.nichado-card{background:var(--bg);border:1px solid var(--bd2);border-radius:14px;padding:1.2rem;position:relative}
+.nichado-ico{font-size:1.4rem;margin-bottom:.6rem}
+.tchip:hover{border-color:var(--pu);transform:translateY(-1px)}
+.tcdot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.tcn{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tcs{font-size:.63rem;color:var(--mt2);margin-top:.1rem}
+/* ── COMPARATIVO ── */
+.compare-sec{background:var(--bg3)}
+.cmp-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.cmp-table th{text-align:left;padding:.75rem 1rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mt2);border-bottom:1px solid var(--bd);background:var(--bg2)}
+.cmp-table th:first-child{width:200px}
+.cmp-table td{padding:.72rem 1rem;border-bottom:1px solid rgba(37,42,69,.5);color:var(--mt)}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table tr.qf-row td{background:rgba(107,76,224,.04);font-weight:600}
+.cmp-table tr.qf-row td:first-child{color:var(--pu2)}
+.cmp-ck{color:var(--gn)}.cmp-cx{color:var(--mt2)}.cmp-am{color:var(--am)}
+/* ── WORKSPACE FEATURES ── */
+.wfg{display:grid;grid-template-columns:repeat(12,1fr);gap:1.2rem}
+.wfc{background:var(--bg2);border:1px solid var(--bd);border-radius:20px;padding:1.9rem;transition:border-color .2s}
+.wfc:hover{border-color:var(--bd2)}
+.wf1{grid-column:span 6}.wf2{grid-column:span 6}
+.wf3{grid-column:span 4}.wf4{grid-column:span 4}.wf5{grid-column:span 4}
+.wf6{grid-column:span 12}
+.wftag{display:inline-block;font-size:.68rem;font-weight:600;padding:.17rem .58rem;border-radius:6px;margin-bottom:.72rem}
+.wftitle{font-family:var(--fd);font-weight:700;font-size:1.08rem;margin-bottom:.48rem}
+.wfdesc{font-size:.862rem;color:var(--mt);line-height:1.6}
+.wsl{margin-top:1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.wsi{display:flex;align-items:center;gap:.65rem;padding:.55rem .7rem;background:var(--sf);border-radius:8px;font-size:.78rem}
+.wsi-ico{font-size:.9rem;flex-shrink:0;width:22px;text-align:center}
+.wsi-lbl{flex:1;font-weight:500}
+.tg-a{font-size:.62rem;padding:.1rem .42rem;border-radius:4px;font-weight:600;background:rgba(0,166,126,.1);color:var(--gn)}
+.tg-p{font-size:.62rem;padding:.1rem .42rem;border-radius:4px;font-weight:600;background:rgba(107,76,224,.15);color:var(--pu2)}
+.tg-b{font-size:.62rem;padding:.1rem .42rem;border-radius:4px;font-weight:600;background:rgba(0,212,255,.12);color:var(--cy)}
+.mplist{margin-top:1.2rem;display:flex;flex-direction:column;gap:.68rem}
+.mpr{display:flex;align-items:center;gap:.68rem;font-size:.76rem}
+.mpl{width:95px;color:var(--mt);flex-shrink:0}
+.mpt{flex:1;height:4px;background:var(--sf);border-radius:2px;overflow:hidden}
+.mpf{height:100%;border-radius:2px}
+.mpv{width:34px;text-align:right;font-weight:600;font-size:.76rem}
+/* ── PLANS ── */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(282px,1fr));gap:1.5rem;max-width:1100px;margin:0 auto}
+.pgrid4{max-width:1380px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.bill-toggle{display:flex;justify-content:center;gap:.4rem;margin-bottom:.5rem;background:var(--bg3);border:1px solid var(--bd);border-radius:100px;padding:.3rem;max-width:340px;margin-left:auto;margin-right:auto}
+.bt-opt{flex:1;padding:.55rem 1.1rem;border-radius:100px;border:none;background:transparent;color:var(--mt);font-size:.83rem;font-weight:600;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;gap:.4rem}
+.bt-opt.act{background:var(--pu);color:#fff}
+.bt-save{font-size:.65rem;background:rgba(0,166,126,.18);color:var(--gn);padding:.1rem .45rem;border-radius:100px;font-weight:700}
+.bt-opt.act .bt-save{background:rgba(255,255,255,.2);color:#fff}
+.pc.cs{border-color:rgba(0,166,126,.3)}
+.pbc{background:linear-gradient(90deg,#0a8a5c,var(--gn))}
+.ppr-anual-note{font-size:.74rem;color:var(--gn);margin-top:-.4rem;margin-bottom:.5rem;font-weight:600}
+.pbtn-cs{background:rgba(0,166,126,.12);border-color:var(--gn);color:var(--gn)}
+.pay-methods{display:flex;align-items:center;justify-content:center;gap:.5rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--bd)}
+.pay-lbl{font-size:.76rem;color:var(--mt2);margin-right:.3rem}
+.pay-badge{font-size:.74rem;color:var(--mt);background:var(--bg3);border:1px solid var(--bd);border-radius:100px;padding:.3rem .75rem}
+.cr-equiv-box{margin-top:.55rem;padding-top:.5rem;border-top:1px dashed var(--bd)}
+.cr-equiv-sum{font-size:.72rem;color:var(--mt2);text-align:center;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;gap:.35rem;flex-wrap:wrap}
+.cr-equiv-sum::-webkit-details-marker{display:none}
+.cr-equiv-box.cr-equiv-pu .cr-equiv-sum{color:var(--pu2)}
+.cr-equiv-box.cr-equiv-cy .cr-equiv-sum{color:var(--cy)}
+.cr-more{font-size:.66rem;opacity:.65;text-decoration:underline}
+.cr-equiv-box[open] .cr-more{display:none}
+.cr-equiv-list{display:flex;flex-direction:column;gap:.32rem;margin-top:.6rem;font-size:.73rem;color:var(--mt);background:var(--bg3);border-radius:8px;padding:.6rem .75rem}
+.cr-equiv-list strong{color:var(--tx)}
+.cr-or{opacity:.6;font-style:italic}
+.pc{background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:2.2rem;position:relative;transition:all .2s}
+.pc:hover{border-color:var(--bd2);transform:translateY(-3px)}
+.pc.ft{border-color:var(--pu);background:linear-gradient(160deg,rgba(107,76,224,.07),var(--bg))}
+.pc.bz{border-color:rgba(0,212,255,.35);background:linear-gradient(160deg,rgba(0,212,255,.06),var(--bg))}
+.pbadge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);color:#fff;font-size:.68rem;font-weight:700;padding:.26rem .95rem;border-radius:100px;white-space:nowrap}
+.pbp{background:var(--pu)}.pbg{background:linear-gradient(90deg,#b8730f,#f5a623)}
+.pname{font-family:var(--fd);font-weight:800;font-size:1.12rem;margin-bottom:.45rem}
+.ppr{font-family:var(--fd);font-weight:800;font-size:2.75rem;line-height:1;margin:1rem 0 .33rem;letter-spacing:-2px}
+.ppr .cur{font-size:1.05rem;font-weight:500;vertical-align:super;letter-spacing:0}
+.ppr .per{font-size:.88rem;font-weight:400;color:var(--mt);letter-spacing:0}
+.pdsc{font-size:.8rem;color:var(--mt);margin-bottom:1.4rem;line-height:1.5}
+.pdiv{height:1px;background:var(--bd);margin-bottom:1.2rem}
+.wst{display:flex;align-items:center;gap:.5rem;background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:.6rem .8rem;margin-bottom:.9rem}
+.wst-ico{font-size:.95rem}.wst-nm{font-weight:600;font-size:.8rem}.wst-sb{font-size:.7rem;color:var(--mt2)}
+.cib{border-radius:10px;padding:.68rem;margin-bottom:.9rem;display:flex;align-items:center;gap:.58rem;border:1px solid}
+.cib-pro{background:rgba(0,166,126,.06);border-color:rgba(0,166,126,.2)}
+.cib-biz{background:rgba(245,166,35,.06);border-color:rgba(245,166,35,.25)}
+.cib-ico{font-size:1.1rem;flex-shrink:0}.cib-nm{font-weight:600;font-size:.78rem}
+.cib-nm.gn{color:var(--gn)}.cib-nm.am{color:var(--am)}.cib-sub{font-size:.68rem;color:var(--mt2)}
+.cert-row{display:inline-flex;align-items:center;gap:.32rem;background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.25);border-radius:6px;padding:.18rem .58rem;font-size:.7rem;color:var(--am);margin-bottom:.7rem}
+.pfeats{list-style:none;display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.9rem}
+.pfeats li{font-size:.83rem;color:var(--mt);display:flex;align-items:flex-start;gap:.52rem}
+.ck{color:var(--gn);flex-shrink:0;font-size:.78rem;margin-top:.12rem}
+.cx{color:var(--mt2);flex-shrink:0;font-size:.78rem;margin-top:.12rem}
+.pfeats li.off{opacity:.4}.pfeats li strong{color:var(--tx)}
+.pbtn{width:100%;padding:.82rem;border-radius:12px;font-size:.88rem;font-weight:600;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--tx);transition:all .2s}
+.pbtn:hover{border-color:var(--pu);color:var(--pu)}
+.pc.ft .pbtn{background:var(--pu);border-color:var(--pu);color:#fff}.pc.ft .pbtn:hover{opacity:.87}
+.pc.bz .pbtn{background:rgba(0,212,255,.1);border-color:var(--cy);color:var(--cy)}.pc.bz .pbtn:hover{background:rgba(0,212,255,.18)}
+/* GARANTIA */
+.garantia-bar{display:flex;align-items:center;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:2.5rem;padding:1.5rem;background:var(--bg);border:1px solid var(--bd);border-radius:16px;max-width:1100px;margin-left:auto;margin-right:auto}
+.gb-item{display:flex;align-items:center;gap:.55rem;font-size:.82rem}
+.gb-ico{font-size:1.2rem;flex-shrink:0}
+.gb-text{color:var(--mt)}.gb-text strong{color:var(--tx)}
+/* BIZ EXCLUSIVES */
+.bex{margin-top:1.5rem;background:linear-gradient(135deg,rgba(0,212,255,.07),rgba(107,76,224,.05));border:1px solid rgba(0,212,255,.2);border-radius:16px;padding:1.65rem;max-width:1100px;margin-left:auto;margin-right:auto}
+.bex-hdr{display:flex;align-items:center;gap:.7rem;margin-bottom:1rem}
+.bex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.8rem}
+.bex-item{background:rgba(0,212,255,.05);border:1px solid rgba(0,212,255,.14);border-radius:10px;padding:.85rem}
+.bex-ico{font-size:.95rem;margin-bottom:.32rem}.bex-n{font-weight:600;font-size:.83rem;margin-bottom:.2rem}.bex-s{font-size:.73rem;color:var(--mt)}
+/* AFF BAR */
+.aff-bar{background:linear-gradient(135deg,rgba(107,76,224,.12),rgba(0,212,255,.08));border:1px solid rgba(107,76,224,.25);border-radius:16px;padding:1.75rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:2rem;max-width:1100px;margin-left:auto;margin-right:auto}
+.aff-bar-l h3{font-family:var(--fd);font-weight:800;font-size:1.1rem;margin-bottom:.28rem}
+.aff-bar-l p{font-size:.8rem;color:var(--mt)}
+.aff-bar-btn{background:var(--pu);color:#fff;padding:.82rem 1.65rem;border-radius:12px;font-weight:700;font-size:.88rem;border:none;cursor:pointer;white-space:nowrap;transition:all .2s;display:flex;align-items:center;gap:.45rem}
+.aff-bar-btn:hover{opacity:.87;transform:translateY(-2px)}
+/* SPONSORS */
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.sc{background:var(--bg2);border:1px solid var(--bd);border-radius:18px;padding:1.7rem;transition:border-color .2s}
+.sc:hover{border-color:var(--pu)}
+.stier{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.38rem}
+.td{color:#a8edff}.tg2{color:var(--am)}.ts2{color:#b0bec5}
+.sname{font-family:var(--fd);font-weight:800;font-size:1.18rem;margin-bottom:.32rem}
+.sdsc{font-size:.8rem;color:var(--mt);margin-bottom:1rem;line-height:1.5}
+.sperks{list-style:none;display:flex;flex-direction:column;gap:.42rem;margin-bottom:1.3rem}
+.sperks li{font-size:.77rem;color:var(--mt);display:flex;align-items:center;gap:.42rem}
+.sperks li::before{content:'✦';color:var(--pu2);font-size:.6rem}
+.sbtn{width:100%;padding:.68rem;border-radius:10px;font-size:.82rem;font-weight:600;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--tx);transition:all .2s}
+.sbtn:hover{border-color:var(--pu);background:rgba(107,76,224,.08)}
+/* TESTI */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.tcard{background:var(--bg2);border:1px solid var(--bd);border-radius:16px;padding:1.65rem}
+.tstars{color:var(--am);font-size:.78rem;margin-bottom:.78rem}
+.ttxt{font-size:.858rem;color:var(--mt);line-height:1.7;margin-bottom:1.15rem}
+.tauth{display:flex;align-items:center;gap:.68rem}
+.tav{width:35px;height:35px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.73rem;flex-shrink:0}
+.tname{font-weight:600;font-size:.82rem}.trole{font-size:.72rem;color:var(--mt2)}
+/* FAQ */
+.fwrap{max-width:720px;margin:0 auto}
+.fitem{border-bottom:1px solid var(--bd)}
+.fq{width:100%;background:none;border:none;color:var(--tx);padding:1.15rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.92rem;font-weight:500;cursor:pointer;text-align:left;transition:color .15s}
+.fq:hover{color:var(--pu2)}
+.farr{font-size:.76rem;transition:transform .2s;flex-shrink:0;color:var(--mt)}
+.fitem.op .farr{transform:rotate(180deg)}
+.fa{font-size:.858rem;color:var(--mt);line-height:1.7;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .2s}
+.fitem.op .fa{max-height:400px;padding-bottom:1.15rem}
+/* CTA */
+.ctab{background:linear-gradient(135deg,rgba(107,76,224,.18),rgba(0,212,255,.1) 50%,rgba(0,166,126,.08));border-top:1px solid rgba(107,76,224,.2);border-bottom:1px solid rgba(107,76,224,.2);padding:6rem 2rem;text-align:center}
+.ctab h2{font-family:var(--fd);font-weight:800;font-size:clamp(2rem,4.5vw,3.5rem);letter-spacing:-1.5px;margin-bottom:1rem}
+.ctab p{color:var(--mt);max-width:500px;margin:0 auto 2.5rem;font-size:1rem}
+.ctabtns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.bpl{background:var(--pu);color:#fff;padding:1rem 2.5rem;border-radius:12px;font-weight:700;font-size:1rem;border:none;cursor:pointer;transition:all .2s}
+.bpl:hover{opacity:.88;transform:translateY(-2px);box-shadow:0 12px 40px rgba(107,76,224,.4)}
+.bsl{background:transparent;color:var(--tx);padding:1rem 2rem;border-radius:12px;font-size:1rem;border:1px solid var(--bd);cursor:pointer;transition:all .2s}
+.bsl:hover{border-color:var(--pu);color:var(--pu2)}
+/* CONTACT */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:1rem;max-width:900px;margin:2.3rem auto 0}
+.ccard{background:var(--bg);border:1px solid var(--bd);border-radius:14px;padding:1.55rem;text-align:center;transition:border-color .2s}
+.ccard:hover{border-color:var(--pu)}
+.cico{font-size:1.9rem;margin-bottom:.65rem}.ctit{font-weight:600;margin-bottom:.28rem;font-size:.88rem}
+.csub{font-size:.76rem;color:var(--mt);margin-bottom:.8rem}.ceml{color:var(--pu2);font-size:.8rem}
+/* MODALS */
+.mov{display:none;position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.76);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:1rem}
+.mov.op{display:flex}
+.modal{background:var(--bg2);border:1px solid var(--bd);border-radius:20px;max-width:760px;width:100%;max-height:88vh;display:flex;flex-direction:column}
+.mhdr{padding:1.45rem 1.9rem;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;flex-shrink:0}
+.mtitle{font-family:var(--fd);font-weight:700;font-size:1.08rem}
+.mclose{width:31px;height:31px;border-radius:8px;background:var(--sf);border:none;color:var(--mt);cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:all .15s}
+.mclose:hover{background:var(--bd);color:var(--tx)}
+.mbody{padding:1.9rem;overflow-y:auto;font-size:.858rem;color:var(--mt);line-height:1.8}
+.mbody h3{color:var(--tx);font-weight:600;font-size:.92rem;margin:1.35rem 0 .48rem}.mbody h3:first-child{margin-top:0}
+.mbody p{margin-bottom:.7rem}.mbody ul{margin:.45rem 0 .7rem 1.2rem;display:flex;flex-direction:column;gap:.32rem}
+.fg{margin-bottom:.9rem}.fl{display:block;font-size:.73rem;color:var(--mt);margin-bottom:.28rem}
+.fi{width:100%;background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:.58rem .82rem;color:var(--tx);font-size:.858rem;font-family:var(--fb);transition:border-color .2s}
+.fi:focus{outline:none;border-color:var(--pu)}
+.fsel{width:100%;background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:.58rem .82rem;color:var(--tx);font-size:.858rem;font-family:var(--fb);appearance:none;cursor:pointer}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.bksec{background:var(--bg3);border-radius:12px;padding:.95rem;margin-bottom:.9rem}
+.bksec h5{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--mt2);margin-bottom:.7rem}
+.fsub{width:100%;background:var(--pu);border:none;border-radius:10px;padding:.82rem;color:#fff;font-size:.88rem;font-weight:600;cursor:pointer;transition:opacity .2s}
+.fsub:hover{opacity:.87}
+.finfo{background:rgba(107,76,224,.08);border:1px solid rgba(107,76,224,.2);border-radius:8px;padding:.7rem;margin-bottom:.9rem;font-size:.73rem;color:var(--mt);line-height:1.5}
+/* FOOTER */
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:4rem 2rem 0}
+.ftin{max-width:1200px;margin:0 auto}
+.fttop{display:grid;grid-template-columns:265px 1fr;gap:4rem;padding-bottom:3rem;border-bottom:1px solid var(--bd)}
+.ftbrand p{font-size:.82rem;color:var(--mt);line-height:1.6;margin:1rem 0 1.3rem}
+.ftsoc{display:flex;gap:.58rem}
+.socbtn{width:37px;height:37px;border-radius:9px;background:var(--sf);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;font-size:.92rem;cursor:pointer;transition:all .2s;color:var(--mt);text-decoration:none}
+.socbtn:hover{border-color:var(--pu);color:var(--tx);transform:translateY(-2px)}
+.ftlinks{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem}
+.ftcol h4{font-weight:600;font-size:.83rem;margin-bottom:.95rem;color:var(--tx)}
+.ftcol ul{list-style:none;display:flex;flex-direction:column;gap:.48rem}
+.ftcol li a,.ftcol li span{font-size:.79rem;color:var(--mt);cursor:pointer;transition:color .15s;display:block}
+.ftcol li a:hover,.ftcol li span:hover{color:var(--tx)}
+.ftbot{display:flex;justify-content:space-between;align-items:center;padding:1.45rem 0;flex-wrap:wrap;gap:1rem;font-size:.76rem;color:var(--mt2)}
+.ftbl{display:flex;gap:1.15rem}
+.ftbl span{cursor:pointer;transition:color .15s}.ftbl span:hover{color:var(--mt)}
+.ftbadge{display:inline-flex;align-items:center;gap:.38rem;background:var(--sf);border:1px solid var(--bd);border-radius:100px;padding:.2rem .68rem;font-size:.68rem;color:var(--mt)}
+/* SECURITY BADGES */
+.sec-badges{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-top:2rem}
+.sec-badge{display:flex;align-items:center;gap:.45rem;background:var(--sf);border:1px solid var(--bd);border-radius:100px;padding:.35rem .85rem;font-size:.72rem;color:var(--mt)}
+/* REEMBOLSO BANNER */
+.reimb-bar{background:rgba(0,166,126,.06);border:1px solid rgba(0,166,126,.2);border-radius:12px;padding:1rem 1.5rem;display:flex;align-items:center;gap:.85rem;max-width:1100px;margin:1.5rem auto 0;flex-wrap:wrap}
+.reimb-ico{font-size:1.5rem;flex-shrink:0}
+.reimb-text strong{color:var(--gn);font-size:.88rem}
+.reimb-text p{font-size:.78rem;color:var(--mt);margin-top:.15rem}
+@media(max-width:960px){.nlinks{display:none}.hbg{display:flex}.wfg .wf1,.wfg .wf2,.wfg .wf3,.wfg .wf4,.wfg .wf5,.wfg .wf6{grid-column:span 12}.fttop{grid-template-columns:1fr;gap:2rem}.ftlinks{grid-template-columns:repeat(2,1fr)}.hwp-body{grid-template-columns:1fr}.hwp-sb{display:none}.aff-bar{flex-direction:column;text-align:center}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.abig{flex-direction:column;align-items:center}.abc{max-width:100%;width:100%}.pgrid{grid-template-columns:1fr}.ctabtns{flex-direction:column;align-items:center}.frow{grid-template-columns:1fr}.ftlinks{grid-template-columns:1fr 1fr}.hwp{display:none}.stats-grid{grid-template-columns:1fr 1fr}.stat-item{border-right:none;border-bottom:1px solid var(--bd)}}
+</style>
+</head>
+<body>
+
+<!-- ═══ COOKIE BANNER ═══ -->
+<div id="cookie-banner">
+  <p>🍪 Usamos cookies para melhorar sua experiência e analisar o tráfego. Ao continuar, você concorda com nossa <a href="#" onclick="openM('mck');return false">Política de Cookies</a> e <a href="#" onclick="openM('mp');return false">Política de Privacidade</a>, em conformidade com a LGPD.</p>
+  <div class="cookie-btns">
+    <button class="btn-cookie-ok" onclick="acceptCookies()">Aceitar todos</button>
+    <button class="btn-cookie-no" onclick="refuseCookies()">Somente essenciais</button>
+  </div>
+</div>
+
+<!-- ═══ WHATSAPP BTN ═══ -->
+<a id="wabtn" href="https://wa.me/5511999999999?text=Olá!%20Tenho%20interesse%20na%20Competenc." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <div class="wa-tooltip">Fale no WhatsApp</div>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.532 5.86L.062 23.999l6.293-1.45A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.816 9.816 0 01-5.064-1.408l-.363-.214-3.738.862.892-3.633-.237-.374A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+</a>
+
+<!-- ═══ LEAD POP-UP ═══ -->
+<div id="lead-popup">
+  <div class="lp-box">
+    <button class="lp-close" onclick="closeLeadPopup()">✕</button>
+    <div class="lp-badge">🎁 Oferta exclusiva por tempo limitado</div>
+    <h2>Crie conteúdo com IA em <span class="gr">10 minutos</span></h2>
+    <p>Cadastre seu e-mail e ganhe acesso imediato ao workspace com <strong style="color:var(--tx)">100 créditos de IA gratuitos</strong> para testar todas as ferramentas.</p>
+    <input class="lp-input" type="text" id="lp-nome" placeholder="Seu nome" style="margin-bottom:.55rem">
+    <input class="lp-input" type="email" id="lp-email" placeholder="Seu melhor e-mail">
+    <button class="lp-btn" onclick="submitLead()">Quero meu acesso grátis →</button>
+    <span class="lp-skip" onclick="closeLeadPopup()">Não, obrigado. Prefiro pagar mais.</span>
+    <p style="font-size:.65rem;color:var(--mt2);margin-top:.75rem">Sem spam. Cancele quando quiser. 🔒 LGPD compliant.</p>
+  </div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="nav">
+  <div class="ni">
+    <div class="nlogo" onclick="scrollTo(0,0)">
+      <div class="lm">C</div>
+      <div class="lt">Compet<span>enc</span></div>
+    </div>
+    <div class="nlinks">
+      <div class="nl hdd" style="position:relative">Workspace
+        <div class="dd">
+          <a href="#tools" class="ddi">🤖 42 Ferramentas de IA</a>
+          <a href="#workspace" class="ddi">📁 Workspace de Projetos</a>
+          <a href="#workspace" class="ddi">⚙️ Criador de Agentes</a>
+          <a href="#plans" class="ddi">🎓 Cursos + Certificado Digital</a>
+        </div>
+      </div>
+      <a href="#how" class="nl">Como funciona</a>
+      <a href="#plans" class="nl">Planos</a>
+      <a href="#sponsors" class="nl">Patrocinadores</a>
+      <a href="#faq" class="nl">FAQ</a>
+      <a href="#contact" class="nl">Contato</a>
+    </div>
+    <div class="nact">
+      <button class="bng">Entrar</button>
+      <button class="bnc" onclick="openLeadPopup()">Começar grátis</button>
+    </div>
+    <div class="hbg" onclick="toggleM()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="#tools" class="mnl" onclick="toggleM()">🤖 Ferramentas de IA</a>
+  <a href="#how" class="mnl" onclick="toggleM()">⚡ Como funciona</a>
+  <a href="#workspace" class="mnl" onclick="toggleM()">📁 Workspace</a>
+  <a href="#plans" class="mnl" onclick="toggleM()">💳 Planos</a>
+  <a href="#sponsors" class="mnl" onclick="toggleM()">🤝 Patrocinadores</a>
+  <a href="#faq" class="mnl" onclick="toggleM()">❓ FAQ</a>
+  <a href="#contact" class="mnl" onclick="toggleM()">📧 Contato</a>
+  <div style="margin-top:1rem;display:flex;flex-direction:column;gap:.7rem">
+    <button class="bhg" style="width:100%">Entrar</button>
+    <button class="bhp" style="width:100%;border:none" onclick="openLeadPopup()">Começar grátis</button>
+  </div>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="hgrid"></div>
+  <div class="heb"><span class="ldot"></span>Workspace de IA para Criadores · Brasil</div>
+  <h1>Seu espaço de trabalho.<br><span class="gr">Potencializado por IA.</span></h1>
+  <p class="hsub">Projetos, calendário editorial, 42 ferramentas de IA, criador de agentes e cursos com certificado digital — tudo em um único workspace em português.</p>
+  <div class="hbtns">
+    <button class="bhp" onclick="openLeadPopup()">Criar workspace grátis — 100 créditos</button>
+    <button class="bhg" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">Como funciona →</button>
+  </div>
+  <!-- SOCIAL PROOF -->
+  <div class="social-proof">
+    <div class="sp-avatars">
+      <div class="sp-av" style="background:linear-gradient(135deg,#6B4CE0,#00D4FF)">MR</div>
+      <div class="sp-av" style="background:linear-gradient(135deg,#00A67E,#00D4FF)">AL</div>
+      <div class="sp-av" style="background:linear-gradient(135deg,#F5A623,#F5455A)">CF</div>
+      <div class="sp-av" style="background:linear-gradient(135deg,#8B6FE3,#F5455A)">PS</div>
+      <div class="sp-av" style="background:linear-gradient(135deg,#00D4FF,#6B4CE0)">+</div>
+    </div>
+    <div class="sp-text"><strong>+248 criadores</strong> já usam o workspace · <span style="color:var(--am)">★★★★★</span> 4.9/5</div>
+  </div>
+  <!-- WORKSPACE PREVIEW -->
+  <div class="hwp">
+    <div class="hwp-bar">
+      <div class="hwp-dot" style="background:#ff5f57"></div><div class="hwp-dot" style="background:#febc2e"></div><div class="hwp-dot" style="background:#28c840"></div>
+      <div class="hwp-url">app.competenc.com.br/workspace</div>
+    </div>
+    <div class="hwp-body">
+      <div class="hwp-sb">
+        <div class="hwp-sb-t">Meus Projetos</div>
+        <div class="hwp-sb-i a">📁 Canal Principal</div>
+        <div class="hwp-sb-i">🎬 Série Shorts IA</div>
+        <div class="hwp-sb-i">📧 Newsletter</div>
+        <div class="hwp-sb-t" style="margin-top:.82rem">Ferramentas</div>
+        <div class="hwp-sb-i">🤖 Hub de IA</div>
+        <div class="hwp-sb-i">⚙️ Agentes</div>
+        <div class="hwp-sb-i">📊 Métricas</div>
+        <div class="hwp-sb-i">🎓 Cursos</div>
+      </div>
+      <div class="hwp-main">
+        <div class="hwp-mt">📁 Canal Principal — Junho 2025</div>
+        <div class="hwp-cards">
+          <div class="hwp-card"><div class="hwp-ci">📝</div><div class="hwp-cn">Roteiro gerado</div><div class="hwp-cs">GPT-4o · 2 min atrás</div></div>
+          <div class="hwp-card"><div class="hwp-ci">🖼️</div><div class="hwp-cn">Thumbnail criada</div><div class="hwp-cs">DALL-E 3 · A/B ativo</div></div>
+          <div class="hwp-card"><div class="hwp-ci">🎙️</div><div class="hwp-cn">Narração gerada</div><div class="hwp-cs">ElevenLabs · 3m24s</div></div>
+        </div>
+        <div class="hwp-cal">
+          <div class="hwp-cal-h"><span style="font-family:var(--fd);font-weight:700;font-size:.76rem">Calendário Editorial</span><span style="font-size:.66rem;color:var(--mt)">Jun 2025</span></div>
+          <div class="hwp-cal-d"><div class="hwp-cal-day">D</div><div class="hwp-cal-day">S</div><div class="hwp-cal-day">T</div><div class="hwp-cal-day">Q</div><div class="hwp-cal-day">Q</div><div class="hwp-cal-day">S</div><div class="hwp-cal-day">S</div></div>
+          <div class="hwp-cal-d" style="margin-top:.18rem">
+            <div class="hwp-cal-c"></div><div class="hwp-cal-c"></div><div class="hwp-cal-c"></div><div class="hwp-cal-c">1</div><div class="hwp-cal-c h">2</div><div class="hwp-cal-c">3</div><div class="hwp-cal-c">4</div>
+            <div class="hwp-cal-c">5</div><div class="hwp-cal-c h">6</div><div class="hwp-cal-c">7</div><div class="hwp-cal-c">8</div><div class="hwp-cal-c">9</div><div class="hwp-cal-c h">10</div><div class="hwp-cal-c">11</div>
+            <div class="hwp-cal-c">12</div><div class="hwp-cal-c">13</div><div class="hwp-cal-c h">14</div><div class="hwp-cal-c t">15</div><div class="hwp-cal-c">16</div><div class="hwp-cal-c h">17</div><div class="hwp-cal-c">18</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MÓDULOS FLAGSHIP ═══ -->
+<section id="flagship" class="sec flag-sec" style="background:var(--bg)">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Módulos em Destaque</div>
+      <h2 class="stitle">Duas dores. Resolvidas.</h2>
+      <p class="ssub" style="margin:0 auto">Ferramentas prontas para os dois problemas que mais tiram o sono de quem empreende sozinho.</p>
+    </div>
+    <div class="flag-grid">
+      <div class="flag-card">
+        <div class="flag-ico">📈</div>
+        <div class="flag-title">Enxuga e cresce</div>
+        <p class="flag-desc">Corte de custos com reinvestimento guiado.</p>
+        <div class="flag-metrics">
+          <div class="flag-metric"><span class="flag-metric-ico">💰</span><div><div class="flag-metric-lbl">Economia encontrada</div><div class="flag-metric-val">R$812/mês</div></div></div>
+          <div class="flag-metric"><span class="flag-metric-ico">🎯</span><div><div class="flag-metric-lbl">Sugestão de uso</div><div class="flag-metric-val" style="color:var(--cy)">2 semanas de anúncios</div></div></div>
+        </div>
+        <button class="flag-btn" onclick="openM('mflag-enxuga')">Ver como funciona →</button>
+      </div>
+      <div class="flag-card">
+        <div class="flag-ico" style="background:rgba(0,212,255,.15);border-color:rgba(0,212,255,.3)">📊</div>
+        <div class="flag-title">Dados sem complicação</div>
+        <p class="flag-desc">Planilha bagunçada vira painel executivo.</p>
+        <div class="flag-summary">
+          <div class="flag-summary-hdr"><span class="flag-summary-dot"></span>Resumo automático</div>
+          <p class="flag-summary-txt">Suas vendas cresceram <strong>18%</strong> este mês, puxadas pela categoria <strong>roupas femininas</strong>. Estoque de <strong>calçados</strong> está parado há 40 dias.</p>
+        </div>
+        <button class="flag-btn" onclick="openM('mflag-dados')">Ver como funciona →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TRUST ═══ -->
+<div class="trust">
+  <p>Modelos e plataformas integradas no workspace</p>
+  <div class="tlogos">
+    <div class="tpill">GPT-4o</div><div class="tpill">CLAUDE</div><div class="tpill">GEMINI</div>
+    <div class="tpill">LLAMA</div><div class="tpill">ELEVENLABS</div><div class="tpill">RUNWAY</div>
+    <div class="tpill">DALL-E 3</div><div class="tpill">FLUX</div><div class="tpill">WHISPER</div><div class="tpill">HEYGEN</div>
+  </div>
+</div>
+
+<!-- ═══ STATS COUNTER ═══ -->
+<div class="stats-sec">
+  <div class="sw">
+    <div class="stats-grid">
+      <div class="stat-item"><div class="stat-num" style="color:var(--pu2)" id="c1">0</div><div class="stat-lbl">Usuários ativos</div></div>
+      <div class="stat-item"><div class="stat-num" style="color:var(--cy)" id="c2">0</div><div class="stat-lbl">Ferramentas de IA</div></div>
+      <div class="stat-item"><div class="stat-num" style="color:var(--gn)" id="c3">0</div><div class="stat-lbl">Agentes criados</div></div>
+      <div class="stat-item" style="border-right:none"><div class="stat-num" style="color:var(--am)" id="c4">0</div><div class="stat-lbl">Satisfação dos usuários</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section id="how" class="sec" style="background:var(--bg2)">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Como funciona</div>
+      <h2 class="stitle">Do cadastro ao primeiro resultado<br>em menos de 10 minutos</h2>
+      <p class="ssub" style="margin:0 auto">Sem configuração complexa. Sem precisar saber programar. Apenas criar e produzir.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-step">
+        <div class="how-num">1</div>
+        <div class="how-ico">📝</div>
+        <div class="how-title">Crie sua conta grátis</div>
+        <p class="how-desc">Cadastro em 30 segundos. Sem cartão de crédito. Você já começa com 100 créditos de IA para testar as ferramentas.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">2</div>
+        <div class="how-ico">📁</div>
+        <div class="how-title">Monte seu workspace</div>
+        <p class="how-desc">Crie um projeto para o seu canal ou cliente. Defina o nicho, tom de voz e objetivos. O workspace organiza tudo.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">3</div>
+        <div class="how-ico">🤖</div>
+        <div class="how-title">Escolha a ferramenta de IA</div>
+        <p class="how-desc">Acesse o Hub com 42 IAs integradas. Gere roteiro com GPT-4o, thumbnail com DALL-E, narração com ElevenLabs — tudo no mesmo lugar.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">4</div>
+        <div class="how-ico">🚀</div>
+        <div class="how-title">Publique e repita</div>
+        <p class="how-desc">Use o calendário editorial para planejar a semana inteira. O workspace lembra o contexto do seu canal a cada novo projeto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ AI NUMBERS ═══ -->
+<section id="tools" class="sec" style="background:linear-gradient(180deg,var(--bg),var(--bg2) 50%,var(--bg))">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Ferramentas do Workspace</div>
+      <h2 class="stitle">42 IAs integradas.<br>Um workspace completo.</h2>
+      <p class="ssub" style="margin:0 auto">Texto, vídeo, voz e imagem disponíveis dentro do seu espaço de trabalho.</p>
+    </div>
+    <div class="abig">
+      <div class="abc p"><div class="anum cp">42</div><div class="albl">Modelos de IA integrados</div><div class="asub">LLMs · vídeo · voz · imagem · automação</div></div>
+      <div class="abc c"><div class="anum cc">150+</div><div class="albl">Ferramentas disponíveis</div><div class="asub">Dentro do seu workspace</div></div>
+      <div class="abc g"><div class="anum cg">8</div><div class="albl">Categorias de uso</div><div class="asub">Linguagem · Vídeo · Voz · Imagem · SEO · Agentes · Auto · Pesquisa</div></div>
+      <div class="abc a"><div class="anum ca">1</div><div class="albl">Login para tudo</div><div class="asub">Uma conta. Créditos unificados.</div></div>
+    </div>
+    <div class="cpills" id="cpills">
+      <div class="cpp act" onclick="ft('all',this)">Todos (42)</div>
+      <div class="cpp" onclick="ft('llm',this)">Linguagem (12)</div>
+      <div class="cpp" onclick="ft('video',this)">Vídeo (7)</div>
+      <div class="cpp" onclick="ft('voice',this)">Voz (5)</div>
+      <div class="cpp" onclick="ft('image',this)">Imagem (8)</div>
+      <div class="cpp" onclick="ft('seo',this)">Creator Tools (6)</div>
+      <div class="cpp" onclick="ft('auto',this)">Automação (4)</div>
+    </div>
+    <div class="tgrid" id="tgrid"></div>
+  </div>
+</section>
+
+<!-- ═══ FERRAMENTAS — CARROSSEL POR CATEGORIA ═══ -->
+<section id="ferramentas-grid" class="sec" style="background:var(--bg2)">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Todas as Ferramentas</div>
+      <h2 class="stitle">Uma ferramenta para cada dor do seu negócio.</h2>
+      <p class="ssub" style="margin:0 auto">Navegue por categoria. Use na hora ou veja como funciona antes de começar.</p>
+    </div>
+    <div class="tcarousel-wrap">
+      <div class="tc-cathdr"><span id="tc-catname">Automação</span><span class="tc-catcount" id="tc-catcount">1 / 7</span></div>
+      <div class="tcarousel">
+        <button class="tc-arrow tc-prev" onclick="tcNav(-1)" aria-label="Categoria anterior">‹</button>
+        <div class="tc-viewport"><div class="tc-track" id="tc-track"></div></div>
+        <button class="tc-arrow tc-next" onclick="tcNav(1)" aria-label="Próxima categoria">›</button>
+      </div>
+      <div class="tc-dots" id="tc-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SOLUÇÕES PRONTAS ═══ -->
+<section id="solucoes" class="sec" style="background:var(--bg)">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Novo · Soluções Prontas</div>
+      <h2 class="stitle">Não sabe qual IA usar?<br>Escolha o problema, não a ferramenta.</h2>
+      <p class="ssub" style="margin:0 auto">Mais de 30 soluções dentro do seu projeto — do formulário simples à edição avançada de prompt, conforme você preferir.</p>
+    </div>
+    <div class="cpills" id="spills">
+      <div class="cpp act" onclick="ftSol('all',this)">Todas</div>
+      <div class="cpp" onclick="ftSol('redes',this)">📱 Redes sociais</div>
+      <div class="cpp" onclick="ftSol('atendimento',this)">💬 Atendimento</div>
+      <div class="cpp" onclick="ftSol('vendas',this)">💰 Vendas</div>
+      <div class="cpp" onclick="ftSol('cursos',this)">🎓 Cursos</div>
+      <div class="cpp" onclick="ftSol('produtividade',this)">⚡ Produtividade</div>
+    </div>
+    <div class="tgrid" id="sgrid"></div>
+    <div class="combo-strip">
+      <div class="combo-hdr">
+        <h3 style="font-family:var(--fd);font-weight:800;font-size:1.2rem">🎁 Combos — resolva tudo de uma vez</h3>
+        <p style="color:var(--mt);font-size:.83rem">Várias soluções juntas, com desconto nos créditos</p>
+      </div>
+      <div class="combo-grid">
+        <div class="combo-card">
+          <div class="combo-name">Kit de lançamento de produto</div>
+          <div class="combo-includes">Descrição + anúncio + 5 posts + página de vendas</div>
+          <div class="combo-price"><span class="combo-new">65 créditos</span><span class="combo-old">~80</span></div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-name">Kit mensal de redes sociais</div>
+          <div class="combo-includes">30 ideias + 12 legendas + 8 imagens geradas</div>
+          <div class="combo-price"><span class="combo-new">110 créditos</span><span class="combo-old">~140</span></div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-name">Kit de abertura de curso</div>
+          <div class="combo-includes">Estrutura + módulo 1 + página de vendas + 5 e-mails</div>
+          <div class="combo-price"><span class="combo-new">195 créditos</span><span class="combo-old">~250</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="nichado-strip">
+      <div class="combo-hdr">
+        <h3 style="font-family:var(--fd);font-weight:800;font-size:1.2rem">🤖 Agentes Nichados — funcionário pronto, não ferramenta vazia</h3>
+        <p style="color:var(--mt);font-size:.83rem">Já vêm com o conhecimento do nicho. Você só personaliza com a sua marca.</p>
+      </div>
+      <div class="combo-grid">
+        <div class="nichado-card">
+          <div class="nichado-ico">📱</div>
+          <div class="combo-name">Vendedor de Eletrônicos</div>
+          <div class="combo-includes">Compara specs, responde objeção de preço, converte pro link de afiliado certo</div>
+          <div class="combo-price"><span class="combo-new">45 créditos</span><span style="font-size:.7rem;color:var(--mt2)">ativação · 20cr/mês</span></div>
+        </div>
+        <div class="nichado-card">
+          <div class="nichado-ico">🏠</div>
+          <div class="combo-name">Imobiliária</div>
+          <div class="combo-includes">Qualifica orçamento, urgência e tipo de imóvel antes de passar pro corretor</div>
+          <div class="combo-price"><span class="combo-new">45 créditos</span><span style="font-size:.7rem;color:var(--mt2)">ativação · 20cr/mês</span></div>
+        </div>
+        <div class="nichado-card">
+          <div class="nichado-ico">🍔</div>
+          <div class="combo-name">Delivery / Restaurante</div>
+          <div class="combo-includes">Apresenta cardápio, monta pedido, calcula entrega e confirma</div>
+          <div class="combo-price"><span class="combo-new">45 créditos</span><span style="font-size:.7rem;color:var(--mt2)">ativação · 20cr/mês</span></div>
+        </div>
+        <div class="nichado-card">
+          <div class="nichado-ico">🏥</div>
+          <div class="combo-name">Clínica / Consultório</div>
+          <div class="combo-includes">Verifica disponibilidade, agenda e envia lembrete automaticamente</div>
+          <div class="combo-price"><span class="combo-new">45 créditos</span><span style="font-size:.7rem;color:var(--mt2)">ativação · 20cr/mês</span></div>
+        </div>
+      </div>
+      <p class="tc" style="font-size:.74rem;color:var(--mt2);margin-top:1.2rem">Disponível a partir do Creator Pro · conta dentro do limite de agentes do seu plano</p>
+    </div>
+    <p class="tc" style="font-size:.78rem;color:var(--mt2);margin-top:1.5rem">As soluções ficam dentro de cada projeto do seu workspace — não é uma área separada.</p>
+  </div>
+</section>
+
+<!-- ═══ COMPARATIVO ═══ -->
+<section class="sec compare-sec">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Por que Competenc</div>
+      <h2 class="stitle">Uma plataforma.<br>Várias assinaturas substituídas.</h2>
+      <p class="ssub" style="margin:0 auto">Compare com o que você pagaria usando tudo separado — só em inglês e sem integração.</p>
+    </div>
+    <div style="overflow-x:auto;border-radius:16px;border:1px solid var(--bd);overflow:hidden">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Gestão de projetos</th>
+            <th>IA de texto</th>
+            <th>IA de voz</th>
+            <th>IA de vídeo</th>
+            <th>IA de imagem</th>
+            <th>Agentes no-code</th>
+            <th>Cursos</th>
+            <th>Em português</th>
+            <th>Preço/mês</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="qf-row">
+            <td>⚡ Competenc Pro</td>
+            <td class="cmp-ck">✓</td><td class="cmp-ck">✓</td><td class="cmp-ck">✓</td>
+            <td class="cmp-ck">✓</td><td class="cmp-ck">✓</td><td class="cmp-ck">✓</td>
+            <td class="cmp-ck">✓</td><td class="cmp-ck">✓</td>
+            <td style="color:var(--gn);font-weight:700">R$97</td>
+          </tr>
+          <tr>
+            <td>Notion + GPT + ElevenLabs + Runway + Midjourney</td>
+            <td class="cmp-ck">✓</td><td class="cmp-ck">✓</td><td class="cmp-ck">✓</td>
+            <td class="cmp-ck">✓</td><td class="cmp-ck">✓</td><td class="cmp-cx">✗</td>
+            <td class="cmp-cx">✗</td><td class="cmp-cx">✗ (inglês)</td>
+            <td style="color:var(--rd);font-weight:700">R$490+</td>
+          </tr>
+          <tr>
+            <td>Hotmart (infoprodutos e cursos)</td>
+            <td class="cmp-cx">✗</td><td class="cmp-cx">✗</td><td class="cmp-cx">✗</td>
+            <td class="cmp-cx">✗</td><td class="cmp-cx">✗</td><td class="cmp-cx">✗</td>
+            <td class="cmp-am">Parcial</td><td class="cmp-cx">✗</td>
+            <td style="color:var(--am)">9,9% taxa</td>
+          </tr>
+          <tr>
+            <td>Flowise / Dify (agentes)</td>
+            <td class="cmp-cx">✗</td><td class="cmp-cx">✗</td><td class="cmp-cx">✗</td>
+            <td class="cmp-cx">✗</td><td class="cmp-cx">✗</td><td class="cmp-ck">✓</td>
+            <td class="cmp-cx">✗</td><td class="cmp-cx">✗ (inglês)</td>
+            <td style="color:var(--mt)">R$165/mês</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="text-align:center;margin-top:1.5rem;font-size:.82rem;color:var(--mt)">
+      💡 A Competenc Pro (R$97/mês) substitui assinaturas que custariam <strong style="color:var(--rd)">R$490+ em separado</strong> — só em inglês, sem integração, sem suporte em português.
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WORKSPACE FEATURES ═══ -->
+<section id="workspace" class="sec" style="background:var(--bg)">
+  <div class="sw">
+    <div class="shdr">
+      <div><div class="eye">O Workspace</div><h2 class="stitle">Mais que IA.<br>Um espaço de trabalho completo.</h2></div>
+      <p class="ssub">A Competenc combina 42 IAs com gestão de projetos — como Notion + ElevenLabs + Runway integrados em português.</p>
+    </div>
+    <div class="wfg">
+      <div class="wfc wf1" style="background:linear-gradient(135deg,rgba(107,76,224,.08),var(--bg2))">
+        <span class="wftag" style="background:rgba(107,76,224,.15);color:var(--pu2)">Workspace · Projetos</span>
+        <div class="wftitle">📁 Gerencie projetos de conteúdo</div>
+        <p class="wfdesc">Organize roteiros, briefings, thumbnails e assets por projeto. Cada projeto tem IA integrada com contexto — sem começar do zero a cada vez.</p>
+        <div class="wsl">
+          <div class="wsi"><div class="wsi-ico">📁</div><div class="wsi-lbl">Projetos por canal ou cliente</div><span class="tg-a">Todos os planos</span></div>
+          <div class="wsi"><div class="wsi-ico">📅</div><div class="wsi-lbl">Calendário editorial visual</div><span class="tg-p">Pro+</span></div>
+          <div class="wsi"><div class="wsi-ico">👥</div><div class="wsi-lbl">Colaboração em tempo real</div><span class="tg-b">Business</span></div>
+          <div class="wsi"><div class="wsi-ico">🔐</div><div class="wsi-lbl">Permissões avançadas + SSO</div><span class="tg-b">Business</span></div>
+        </div>
+      </div>
+      <div class="wfc wf2">
+        <span class="wftag" style="background:rgba(0,212,255,.12);color:var(--cy)">Workspace · IA</span>
+        <div class="wftitle">🤖 42 IAs direto no seu projeto</div>
+        <p class="wfdesc">Gere roteiros, imagens, áudios e vídeos sem sair do projeto. O contexto alimenta as IAs — você não começa do zero.</p>
+        <div class="mplist">
+          <div class="mpr"><div class="mpl">Linguagem</div><div class="mpt"><div class="mpf" style="width:85%;background:var(--pu)"></div></div><div class="mpv cp">12</div></div>
+          <div class="mpr"><div class="mpl">Vídeo</div><div class="mpt"><div class="mpf" style="width:50%;background:var(--cy)"></div></div><div class="mpv cc">7</div></div>
+          <div class="mpr"><div class="mpl">Voz & Áudio</div><div class="mpt"><div class="mpf" style="width:35%;background:var(--gn)"></div></div><div class="mpv cg">5</div></div>
+          <div class="mpr"><div class="mpl">Imagem</div><div class="mpt"><div class="mpf" style="width:56%;background:var(--am)"></div></div><div class="mpv ca">8</div></div>
+        </div>
+      </div>
+      <div class="wfc wf3">
+        <span class="wftag" style="background:rgba(0,166,126,.12);color:var(--gn)">Workspace · Agentes</span>
+        <div class="wftitle">⚙️ Agentes de IA dentro do seu projeto</div>
+        <p class="wfdesc">Quer automatizar de verdade? Ative um agente direto no projeto — sem código, sem configurar servidor.</p>
+        <div class="wsl">
+          <div class="wsi"><div class="wsi-ico">🟢</div><div class="wsi-lbl">Contínuo 24h — responde clientes sozinho</div><span class="tg-p">Pro+</span></div>
+          <div class="wsi"><div class="wsi-ico">📅</div><div class="wsi-lbl">Agendado — dispara em horário/condição</div><span class="tg-p">Pro+</span></div>
+        </div>
+      </div>
+      <div class="wfc wf4"><span class="wftag" style="background:rgba(245,166,35,.12);color:var(--am)">Workspace · Creator</span><div class="wftitle">🎬 Creator Tools</div><p class="wfdesc">Roteiros com gancho de 30s, SEO de canal, thumbnails com IA e repurposing de vídeo para Shorts — nativos no workspace.</p></div>
+      <div class="wfc wf5"><span class="wftag" style="background:rgba(245,69,90,.12);color:var(--rd)">Workspace · Cursos</span><div class="wftitle">🎓 Cursos + Certificado</div><p class="wfdesc">Trilhas de IA com tutor integrado. Curso de produção de conteúdo incluído no Pro. Certificado digital verificável no Business.</p></div>
+      <div class="wfc wf6" style="background:var(--bg2)">
+        <span class="wftag" style="background:rgba(107,76,224,.15);color:var(--pu2)">Segurança e confiabilidade</span>
+        <div class="wftitle" style="margin-bottom:.85rem">🔒 Seus dados e projetos 100% protegidos</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem">
+          <div style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:.82rem;display:flex;align-items:center;gap:.6rem"><span style="font-size:1.1rem">🔒</span><div><div style="font-size:.78rem;font-weight:600">Criptografia TLS 1.3</div><div style="font-size:.68rem;color:var(--mt)">Todos os dados em trânsito</div></div></div>
+          <div style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:.82rem;display:flex;align-items:center;gap:.6rem"><span style="font-size:1.1rem">🛡️</span><div><div style="font-size:.78rem;font-weight:600">AES-256 em repouso</div><div style="font-size:.68rem;color:var(--mt)">Projetos e arquivos</div></div></div>
+          <div style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:.82rem;display:flex;align-items:center;gap:.6rem"><span style="font-size:1.1rem">🇧🇷</span><div><div style="font-size:.78rem;font-weight:600">LGPD compliant</div><div style="font-size:.68rem;color:var(--mt)">Lei 13.709/2018</div></div></div>
+          <div style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:.82rem;display:flex;align-items:center;gap:.6rem"><span style="font-size:1.1rem">☁️</span><div><div style="font-size:.78rem;font-weight:600">Backup diário</div><div style="font-size:.68rem;color:var(--mt)">Seus dados nunca se perdem</div></div></div>
+          <div style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:.82rem;display:flex;align-items:center;gap:.6rem"><span style="font-size:1.1rem">📦</span><div><div style="font-size:.78rem;font-weight:600">Exportação livre</div><div style="font-size:.68rem;color:var(--mt)">Seus dados são seus</div></div></div>
+          <div style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:.82rem;display:flex;align-items:center;gap:.6rem"><span style="font-size:1.1rem">🏛️</span><div><div style="font-size:.78rem;font-weight:600">CNPJ verificado</div><div style="font-size:.68rem;color:var(--mt)">Competenc Tec. Ltda.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PLANS ═══ -->
+<section id="plans" class="sec" style="background:var(--bg2)">
+  <div class="sw">
+    <div class="tc mb4">
+      <div class="eye" style="display:block">Planos e Preços</div>
+      <h2 class="stitle">Comece grátis.<br>Assine quando sentir o valor.</h2>
+      <p class="ssub" style="margin:.7rem auto 0">Workspace + cota de créditos de IA. Cancele quando quiser. Sem fidelidade.</p>
+    </div>
+    <div class="bill-toggle">
+      <button class="bt-opt act" id="bt-mensal" onclick="setBilling('mensal')">Mensal</button>
+      <button class="bt-opt" id="bt-anual" onclick="setBilling('anual')">Anual <span class="bt-save">2 meses grátis</span></button>
+    </div>
+    <div class="pgrid pgrid4 mt4">
+      <div class="pc">
+        <div class="pname">Starter</div>
+        <div class="ppr">Grátis</div>
+        <p class="pdsc">3 projetos e 100 créditos. Teste o workspace por 7 dias sem cartão.</p>
+        <div class="pdiv"></div>
+        <div class="wst"><div class="wst-ico">📁</div><div><div class="wst-nm">Workspace Starter</div><div class="wst-sb">3 projetos · 1 GB · 7 dias</div></div></div>
+        <ul class="pfeats">
+          <li><span class="ck">✓</span><strong>3 projetos</strong> de conteúdo ativos</li>
+          <li><span class="ck">✓</span><strong>100 créditos</strong> de IA (uso único · 7 dias)</li>
+          <li><span class="ck">✓</span>3 ferramentas de IA desbloqueadas</li>
+          <li><span class="ck">✓</span>1 agente básico (sem deploy)</li>
+          <li><span class="ck">✓</span>2 aulas demonstrativas</li>
+          <li class="off"><span class="cx">✗</span>Hub completo (42 IAs)</li>
+          <li class="off"><span class="cx">✗</span>Cursos completos</li>
+        </ul>
+        <button class="pbtn" onclick="openLeadPopup()">Criar workspace grátis</button>
+        <p style="font-size:.7rem;color:var(--mt2);text-align:center;margin-top:.6rem">Sem cartão. 7 dias. 100 créditos.</p>
+        <details class="cr-equiv-box">
+          <summary class="cr-equiv-sum">🖼️ 12 imagens <span class="cr-or">ou</span> 🎬 2 vídeos curtos <span class="cr-more">ver tudo ↓</span></summary>
+          <div class="cr-equiv-list">
+            <div>🖼️ até <strong>12</strong> imagens</div>
+            <div>🎬 até <strong>2</strong> vídeos curtos (10s)</div>
+            <div>📱 até <strong>5</strong> posts completos</div>
+            <div>📝 até <strong>20</strong> roteiros de vídeo</div>
+            <div>💬 até <strong>33</strong> legendas prontas</div>
+          </div>
+        </details>
+      </div>
+      <div class="pc cs">
+        <div class="pbadge pbc">🌱 Uso casual</div>
+        <div class="pname">Casual</div>
+        <div class="ppr"><span class="cur">R$</span><span class="ppr-val" data-m="37" data-a="30,83">37</span><span class="per ppr-per">/mês</span></div>
+        <div class="ppr-anual-note" style="display:none">R$370/ano · economize R$74</div>
+        <p class="pdsc">Para quem usa de vez em quando. Soluções prontas sem compromisso de plano completo.</p>
+        <div class="pdiv"></div>
+        <div class="wst" style="border-color:rgba(0,166,126,.25)"><div class="wst-ico">📁</div><div><div class="wst-nm" style="color:var(--gn)">Workspace Casual</div><div class="wst-sb">5 projetos · 3 GB · Solo</div></div></div>
+        <ul class="pfeats">
+          <li><span class="ck">✓</span><strong>200 créditos/mês</strong> renováveis</li>
+          <li><span class="ck">✓</span><strong>5 projetos</strong> de conteúdo ativos</li>
+          <li><span class="ck">✓</span>Todas as Soluções Prontas (formulário e avançado)</li>
+          <li><span class="ck">✓</span>Hub completo (42 IAs)</li>
+          <li class="off"><span class="cx">✗</span>Agentes de IA (contínuos/agendados)</li>
+          <li class="off"><span class="cx">✗</span>Curso incluído</li>
+        </ul>
+        <button class="pbtn pbtn-cs" onclick="openLeadPopup()">Assinar Casual — <span class="cs-btn-price">R$37/mês</span></button>
+        <p style="font-size:.7rem;color:var(--mt2);text-align:center;margin-top:.6rem">Ideal para testar antes do Pro.</p>
+        <details class="cr-equiv-box">
+          <summary class="cr-equiv-sum">🖼️ 25 imagens <span class="cr-or">ou</span> 🎬 4 vídeos curtos <span class="cr-more">ver tudo ↓</span></summary>
+          <div class="cr-equiv-list">
+            <div>🖼️ até <strong>25</strong> imagens</div>
+            <div>🎬 até <strong>4</strong> vídeos curtos (10s)</div>
+            <div>📱 até <strong>10</strong> posts completos</div>
+            <div>📝 até <strong>40</strong> roteiros de vídeo</div>
+            <div>💬 até <strong>66</strong> legendas prontas</div>
+          </div>
+        </details>
+      </div>
+      <div class="pc ft">
+        <div class="pbadge pbp">✦ Mais popular</div>
+        <div class="pname">Creator Pro</div>
+        <div class="ppr"><span class="cur">R$</span><span class="ppr-val" data-m="97" data-a="80,83">97</span><span class="per ppr-per">/mês</span></div>
+        <div class="ppr-anual-note" style="display:none">R$970/ano · economize R$194</div>
+        <p class="pdsc">Workspace completo para criadores individuais. Projetos ilimitados, 42 IAs e curso incluído.</p>
+        <div class="pdiv"></div>
+        <div class="wst" style="border-color:rgba(107,76,224,.25)"><div class="wst-ico">📁</div><div><div class="wst-nm" style="color:var(--pu2)">Workspace Pro</div><div class="wst-sb">Projetos ilimitados · 10 GB · Solo</div></div></div>
+        <div class="cib cib-pro"><div class="cib-ico">🎬</div><div><div class="cib-nm gn">Curso: Como Produzir Conteúdo com IA</div><div class="cib-sub">Incluído · Aulas práticas + Tutor de IA</div></div></div>
+        <ul class="pfeats">
+          <li><span class="ck">✓</span><strong>500 créditos/mês</strong> renováveis</li>
+          <li><span class="ck">✓</span><strong>Projetos ilimitados</strong> + 10 GB</li>
+          <li><span class="ck">✓</span>Calendário editorial visual</li>
+          <li><span class="ck">✓</span>42 IAs integradas (acesso completo)</li>
+          <li><span class="ck">✓</span>Creator Tools para YouTubers</li>
+          <li><span class="ck">✓</span>Até 2 Agentes de IA + deploy</li>
+          <li><span class="ck">✓</span>Dashboard de métricas</li>
+          <li><span class="ck">✓</span>Suporte prioritário</li>
+          <li><span class="ck">✓</span>🔗 Afiliados: 10% recorrente por cada indicado Pro ou Business</li>
+          <li class="off"><span class="cx">✗</span>Certificado digital</li>
+          <li class="off"><span class="cx">✗</span>5 ferramentas exclusivas Business</li>
+        </ul>
+        <button class="pbtn" onclick="openLeadPopup()">Assinar Creator Pro — <span class="pro-btn-price">R$97/mês</span></button>
+        <p style="font-size:.7rem;color:var(--mt2);text-align:center;margin-top:.6rem">Cancele quando quiser. Sem fidelidade.</p>
+        <details class="cr-equiv-box cr-equiv-pu">
+          <summary class="cr-equiv-sum">🖼️ 62 imagens <span class="cr-or">ou</span> 🎬 10 vídeos curtos <span class="cr-more">ver tudo ↓</span></summary>
+          <div class="cr-equiv-list">
+            <div>🖼️ até <strong>62</strong> imagens</div>
+            <div>🎬 até <strong>10</strong> vídeos curtos (10s)</div>
+            <div>📱 até <strong>26</strong> posts completos</div>
+            <div>📝 até <strong>100</strong> roteiros de vídeo</div>
+            <div>💬 até <strong>166</strong> legendas prontas</div>
+          </div>
+        </details>
+      </div>
+      <div class="pc bz">
+        <div class="pbadge pbg">⭐ Business Elite</div>
+        <div class="pname">Business</div>
+        <div class="ppr"><span class="cur">R$</span><span class="ppr-val" data-m="797" data-a="664,17">797</span><span class="per ppr-per">/mês</span></div>
+        <div class="ppr-anual-note" style="display:none">R$7.970/ano · economize R$1.594</div>
+        <p class="pdsc">Workspace de equipe com 5 seats para agências, infoprodutores e devs de agentes.</p>
+        <div class="pdiv"></div>
+        <div class="wst" style="border-color:rgba(0,212,255,.25)"><div class="wst-ico">👥</div><div><div class="wst-nm" style="color:var(--cy)">Workspace Team</div><div class="wst-sb">5 seats · 50 GB · Colaboração real-time</div></div></div>
+        <div class="cib cib-biz"><div class="cib-ico">🎓</div><div><div class="cib-nm am">Curso: Como Produzir Conteúdo com IA</div><div class="cib-sub">Versão avançada + Tutor dedicado</div></div></div>
+        <div class="cert-row">🏆 Certificado Digital verificável incluso</div>
+        <ul class="pfeats">
+          <li><span class="ck">✓</span><strong>3.000 créditos/mês</strong> renováveis</li>
+          <li><span class="ck">✓</span><strong>5 seats incluídos</strong> (R$159/seat)</li>
+          <li><span class="ck">✓</span>Tudo do Creator Pro</li>
+          <li><span class="ck">✓</span>Até 10 Agentes de IA simultâneos</li>
+          <li><span class="ck">✓</span><strong style="color:var(--cy)">+5 ferramentas exclusivas 🔵</strong></li>
+          <li><span class="ck">✓</span>👥 Colaboração em tempo real</li>
+          <li><span class="ck">✓</span>🏆 Certificado digital verificável</li>
+          <li><span class="ck">✓</span>🔗 Afiliados: 10% recorrente por cada indicado Pro ou Business</li>
+          <li><span class="ck">✓</span>API + White-label + Gerente dedicado</li>
+        </ul>
+        <button class="pbtn" onclick="openLeadPopup()">Assinar Business Elite</button>
+        <div style="background:rgba(0,212,255,.05);border:1px solid rgba(0,212,255,.18);border-radius:10px;padding:.78rem;margin-top:.95rem;font-size:.78rem"><strong style="color:var(--cy)">+ Seats adicionais:</strong> <span style="color:var(--mt)">R$149/seat/mês</span></div>
+        <details class="cr-equiv-box cr-equiv-cy">
+          <summary class="cr-equiv-sum">🖼️ 375 imagens <span class="cr-or">ou</span> 🎬 60 vídeos curtos <span class="cr-more">ver tudo ↓</span></summary>
+          <div class="cr-equiv-list">
+            <div>🖼️ até <strong>375</strong> imagens</div>
+            <div>🎬 até <strong>60</strong> vídeos curtos (10s)</div>
+            <div>📱 até <strong>157</strong> posts completos</div>
+            <div>📝 até <strong>600</strong> roteiros de vídeo</div>
+            <div>💬 até <strong>1.000</strong> legendas prontas</div>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- FORMAS DE PAGAMENTO -->
+    <div class="pay-methods">
+      <span class="pay-lbl">Formas de pagamento aceitas:</span>
+      <span class="pay-badge">💳 Cartão de crédito</span>
+      <span class="pay-badge">🅿️ PayPal</span>
+      <span class="pay-badge">🍎 Apple Pay</span>
+      <span class="pay-badge">🤖 Google Pay</span>
+      <span class="pay-badge">💠 PIX</span>
+      <span class="pay-badge">🧾 Boleto</span>
+    </div>
+    <p class="tc" style="font-size:.7rem;color:var(--mt2);margin-top:.6rem">*No plano anual, o valor mensal exibido é uma média — a cobrança é única, equivalente a 10 meses (você usa 12).</p>
+
+    <!-- GARANTIA E REEMBOLSO -->
+    <div class="reimb-bar">
+      <div class="reimb-ico">🛡️</div>
+      <div class="reimb-text">
+        <strong>Garantia de 7 dias (CDC) — Reembolso total sem perguntas</strong>
+        <p>Se em 7 dias você não ficar satisfeito com a Competenc, devolvemos 100% do valor pago. Sem burocracia, sem perguntas. Sua proteção é garantida pelo Código de Defesa do Consumidor.</p>
+      </div>
+    </div>
+
+    <!-- BIZ EXCLUSIVES -->
+    <div class="bex mt3">
+      <div class="bex-hdr"><span style="font-size:1.2rem">🔵</span><div><div style="font-family:var(--fd);font-weight:700;font-size:.95rem">5 ferramentas exclusivas do Business</div><div style="font-size:.75rem;color:var(--mt)">Não disponíveis no Creator Pro</div></div></div>
+      <div class="bex-grid">
+        <div class="bex-item"><div class="bex-ico">👤</div><div class="bex-n">HeyGen Avatar IA</div><div class="bex-s">Apresentador digital + clone de voz</div></div>
+        <div class="bex-item"><div class="bex-ico">🎞️</div><div class="bex-n">Kling AI Vídeo 4K</div><div class="bex-s">Geração de vídeos premium</div></div>
+        <div class="bex-item"><div class="bex-ico">🎵</div><div class="bex-n">Suno AI Música</div><div class="bex-s">Trilhas sonoras geradas por IA</div></div>
+        <div class="bex-item"><div class="bex-ico">📊</div><div class="bex-n">Analytics Avançado</div><div class="bex-s">ROI e performance dos agentes</div></div>
+        <div class="bex-item"><div class="bex-ico">🔄</div><div class="bex-n">Repurposing Auto</div><div class="bex-s">Vídeo longo → Shorts em 1 clique</div></div>
+      </div>
+    </div>
+
+    <!-- SECURITY BADGES -->
+    <div class="sec-badges">
+      <div class="sec-badge">🔒 SSL/TLS Criptografado</div>
+      <div class="sec-badge">🇧🇷 LGPD Compliant</div>
+      <div class="sec-badge">🛡️ Pagamento seguro via Stripe</div>
+      <div class="sec-badge">📦 Cancelamento sem fidelidade</div>
+      <div class="sec-badge">🔄 7 dias de garantia CDC</div>
+    </div>
+
+    <!-- AFF BAR -->
+    <div class="aff-bar">
+      <div class="aff-bar-l">
+        <h3>🔗 Programa de Afiliados</h3>
+        <p>Disponível para assinantes Pro e Business · <strong>10% de comissão recorrente quando seu indicado assina o Pro ou Business</strong> · PIX automático todo dia 5</p>
+      </div>
+      <button class="aff-bar-btn" onclick="openM('maff')">Acessar o programa de afiliados →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SPONSORS ═══ -->
+<section id="sponsors" class="sec" style="background:var(--bg)">
+  <div class="sw">
+    <div class="tc mb4"><div class="eye" style="display:block">Patrocinadores</div><h2 class="stitle">Seja parte do ecossistema Competenc</h2><p class="ssub" style="margin:0 auto">Conecte sua marca a criadores, YouTubers e devs de IA do Brasil.</p></div>
+    <div class="sgrid mt4">
+      <div class="sc" style="border-color:rgba(168,237,255,.3);background:linear-gradient(160deg,rgba(168,237,255,.05),var(--bg2))">
+        <div class="stier td">💎 Diamond</div><div class="sname" style="color:#a8edff">Patrocinador Master</div>
+        <p class="sdsc">Visibilidade máxima no workspace, cursos e em todas as comunicações com a base.</p>
+        <ul class="sperks"><li>Logo no navbar e na landing page</li><li>Menção em todos os e-mails</li><li>Slot exclusivo nos cursos</li><li>Banner no dashboard de todos os usuários</li><li>Posts dedicados nas redes sociais</li><li>1 webinar co-branded por trimestre</li></ul>
+        <button class="sbtn" onclick="openM('ms')">Solicitar proposta Diamond</button>
+      </div>
+      <div class="sc" style="border-color:rgba(245,166,35,.3);background:linear-gradient(160deg,rgba(245,166,35,.05),var(--bg2))">
+        <div class="stier tg2">🥇 Gold</div><div class="sname" style="color:var(--am)">Patrocinador Ouro</div>
+        <p class="sdsc">Alcance qualificado nos conteúdos educacionais e no workspace.</p>
+        <ul class="sperks"><li>Logo na landing page e área de membros</li><li>Menção quinzenal para a base</li><li>Slot em 2 módulos dos cursos</li><li>Post mensal nas redes sociais</li></ul>
+        <button class="sbtn" onclick="openM('ms')">Solicitar proposta Gold</button>
+      </div>
+      <div class="sc" style="border-color:rgba(176,190,197,.3)">
+        <div class="stier ts2">🥈 Silver</div><div class="sname" style="color:#b0bec5">Patrocinador Prata</div>
+        <p class="sdsc">Visibilidade estratégica para alcançar empreendedores digitais.</p>
+        <ul class="sperks"><li>Logo na seção de patrocinadores</li><li>Menção mensal para a base</li><li>1 post mensal nas redes</li></ul>
+        <button class="sbtn" onclick="openM('ms')">Solicitar proposta Silver</button>
+      </div>
+    </div>
+    <div style="margin-top:2rem;text-align:center;background:linear-gradient(135deg,rgba(107,76,224,.1),rgba(0,212,255,.06));border:1px solid rgba(107,76,224,.25);border-radius:20px;padding:2.5rem 2rem">
+      <h3 style="font-family:var(--fd);font-weight:800;font-size:1.3rem;margin-bottom:.6rem">Quer um pacote personalizado?</h3>
+      <p style="color:var(--mt);font-size:.87rem;max-width:480px;margin:0 auto 1.4rem">Propostas sob medida para cada objetivo de marketing.</p>
+      <button class="bpl" onclick="openM('ms')">📧 Falar com o time comercial</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTI ═══ -->
+<section class="sec" style="background:var(--bg2)">
+  <div class="sw">
+    <div class="shdr"><div><div class="eye">Depoimentos</div><h2 class="stitle">Criadores que já usam<br>o workspace Competenc</h2></div></div>
+    <div class="testi-grid">
+      <div class="tcard"><div class="tstars">★★★★★</div><p class="ttxt">"O workspace mudou minha rotina. Todos os projetos do canal em um lugar com calendário editorial e IAs integradas. Economizo mais de R$400 em assinaturas por mês."</p><div class="tauth"><div class="tav" style="background:linear-gradient(135deg,var(--pu),var(--cy))">MR</div><div><div class="tname">Marcos Ribeiro</div><div class="trole">YouTuber · 280k inscritos · Creator Pro</div></div></div></div>
+      <div class="tcard"><div class="tstars">★★★★★</div><p class="ttxt">"Minha agência tem 4 pessoas no Business. A colaboração em tempo real nos deu um nível profissional que antes exigia várias ferramentas separadas em inglês."</p><div class="tauth"><div class="tav" style="background:linear-gradient(135deg,var(--gn),var(--cy))">AL</div><div><div class="tname">Ana Lima</div><div class="trole">CEO Agência de Conteúdo · Business Elite</div></div></div></div>
+      <div class="tcard"><div class="tstars">★★★★★</div><p class="ttxt">"Criei meu agente de atendimento sem programar em 10 minutos. Reduzi 70% das perguntas repetitivas no suporte. ROI imediato já no primeiro mês."</p><div class="tauth"><div class="tav" style="background:linear-gradient(135deg,var(--am),var(--rd))">CF</div><div><div class="tname">Carlos Ferreira</div><div class="trole">Infoprodutor · Dev de Agentes · Business</div></div></div></div>
+      <div class="tcard"><div class="tstars">★★★★★</div><p class="ttxt">"O certificado digital do Business foi meu diferencial. Coloquei no LinkedIn e fechei 3 contratos corporativos em uma semana. Vale muito mais que o investimento."</p><div class="tauth"><div class="tav" style="background:linear-gradient(135deg,var(--pu2),var(--rd))">PS</div><div><div class="tname">Paula Souza</div><div class="trole">Produtora de Conteúdo · Business Elite</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section id="faq" class="sec" style="background:var(--bg)">
+  <div class="sw">
+    <div class="tc mb4"><div class="eye" style="display:block">FAQ</div><h2 class="stitle">Perguntas frequentes</h2></div>
+    <div class="fwrap">
+      <div class="fitem"><button class="fq" onclick="tF(this)">Tem garantia de reembolso? <span class="farr">▾</span></button><div class="fa">Sim. A Competenc oferece garantia total de 7 dias conforme o Código de Defesa do Consumidor (Lei 8.078/90). Se em 7 dias você não ficar satisfeito, devolvemos 100% do valor pago sem burocracia, sem perguntas e sem nenhuma taxa. Basta enviar um e-mail para suporte@competenc.com.br.</div></div>
+      <div class="fitem"><button class="fq" onclick="tF(this)">O workspace funciona como o Notion? <span class="farr">▾</span></button><div class="fa">O workspace da Competenc é focado em produção de conteúdo: projetos por canal, roteiros, briefings, assets e calendário editorial — com 42 ferramentas de IA integradas em cada projeto. Para criadores, substitui o Notion e ainda adiciona todas as IAs em português.</div></div>
+      <div class="fitem"><button class="fq" onclick="tF(this)">Preciso de cartão de crédito para testar? <span class="farr">▾</span></button><div class="fa">Não. O plano Starter é 100% gratuito, sem cartão, sem compromisso. Você cria a conta em 30 segundos e começa a usar os 100 créditos de IA imediatamente. Só pedimos cartão quando você quiser assinar o Creator Pro ou Business.</div></div>
+      <div class="fitem"><button class="fq" onclick="tF(this)">O que são créditos e quanto cada ferramenta consome? <span class="farr">▾</span></button><div class="fa">Créditos são a moeda interna da Competenc. Consumo estimado: texto (GPT-4o) = 5 cr/msg · imagem = 8 cr · voz = 15 cr/min · vídeo 10s = 50 cr · transcrição = 3 cr/min. Creator Pro inclui 500 cr/mês e Business 3.000 cr/mês. Add-on: +300 créditos por R$39.</div></div>
+      <div class="fitem"><button class="fq" onclick="tF(this)">Posso cancelar quando quiser? <span class="farr">▾</span></button><div class="fa">Sim. Sem fidelidade, sem multa. Cancele pelo painel do workspace a qualquer momento. O acesso continua até o fim do período pago. Não dificultamos cancelamentos — é política da Competenc.</div></div>
+      <div class="fitem"><button class="fq" onclick="tF(this)">A Competenc está em conformidade com a LGPD? <span class="farr">▾</span></button><div class="fa">Sim. Operamos em total conformidade com a LGPD (Lei 13.709/2018). Temos DPO designado, dados de projetos são de propriedade do usuário, não usamos conteúdo para treinar IAs e toda comunicação é criptografada. Contato: dpo@competenc.com.br</div></div>
+      <div class="fitem"><button class="fq" onclick="tF(this)">Quais são as 5 ferramentas exclusivas do Business? <span class="farr">▾</span></button><div class="fa">HeyGen Avatar IA (apresentador digital com clone de voz), Kling AI Vídeo 4K (vídeos premium), Suno AI Música (trilhas sonoras), Analytics Avançado (ROI dos agentes) e Repurposing Automático (vídeos longos → Shorts).</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<div class="ctab">
+  <h2>Seu workspace de IA espera por você.</h2>
+  <p>100 créditos grátis. 3 projetos. Sem cartão. Comece em 30 segundos.</p>
+  <div class="ctabtns">
+    <button class="bpl" onclick="openLeadPopup()">Criar workspace grátis</button>
+    <button class="bsl" onclick="openM('mc')">Falar com o time</button>
+  </div>
+  <div class="sec-badges" style="margin-top:2rem">
+    <div class="sec-badge">🛡️ 7 dias de garantia</div>
+    <div class="sec-badge">🔒 Pagamento seguro</div>
+    <div class="sec-badge">📦 Cancele quando quiser</div>
+    <div class="sec-badge">🇧🇷 Suporte em português</div>
+  </div>
+</div>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact" class="sec" style="background:var(--bg2)">
+  <div class="sw">
+    <div class="tc mb3"><div class="eye" style="display:block">Contato</div><h2 class="stitle">Fale com a gente</h2><p class="ssub" style="margin:0 auto">Suporte, patrocínios, imprensa ou jurídico.</p></div>
+    <div class="cgrid">
+      <div class="ccard"><div class="cico">💬</div><div class="ctit">Suporte</div><div class="csub">Dúvidas sobre o workspace</div><div class="ceml">suporte@competenc.com.br</div></div>
+      <div class="ccard"><div class="cico">🤝</div><div class="ctit">Parcerias</div><div class="csub">Negócios e colaborações</div><div class="ceml">parcerias@competenc.com.br</div></div>
+      <div class="ccard"><div class="cico">📢</div><div class="ctit">Patrocínios</div><div class="csub">Marcas e imprensa</div><div class="ceml">comercial@competenc.com.br</div></div>
+      <div class="ccard"><div class="cico">⚖️</div><div class="ctit">DPO / Jurídico</div><div class="csub">LGPD e privacidade</div><div class="ceml">dpo@competenc.com.br</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="ftin">
+    <div class="fttop">
+      <div class="ftbrand">
+        <div class="nlogo" style="margin-bottom:1rem"><div class="lm">C</div><div class="lt">Compet<span>enc</span></div></div>
+        <p>O workspace de IA mais completo para criadores de conteúdo, YouTubers, infoprodutores e desenvolvedores de agentes do Brasil.</p>
+        <div class="ftsoc">
+          <a class="socbtn" href="#" title="YouTube" rel="noopener">▶</a>
+          <a class="socbtn" href="#" title="Instagram" rel="noopener">📷</a>
+          <a class="socbtn" href="#" title="TikTok" rel="noopener">🎵</a>
+          <a class="socbtn" href="#" title="LinkedIn" rel="noopener">in</a>
+          <a class="socbtn" href="#" title="X / Twitter" rel="noopener">𝕏</a>
+          <a class="socbtn" href="#" title="Discord" rel="noopener">💬</a>
+        </div>
+      </div>
+      <div class="ftlinks">
+        <div class="ftcol"><h4>Workspace</h4><ul>
+          <li><a href="#workspace">Projetos & Calendário</a></li>
+          <li><a href="#tools">Hub de IA (42 modelos)</a></li>
+          <li><a href="#workspace">Criador de Agentes</a></li>
+          <li><a href="#plans">Cursos + Certificado</a></li>
+          <li><span>API & Integrações</span></li>
+        </ul></div>
+        <div class="ftcol"><h4>Empresa</h4><ul>
+          <li><span onclick="openM('mab')">Sobre nós</span></li>
+          <li><a href="#sponsors">Patrocinadores</a></li>
+          <li><span onclick="openM('mpr')">Imprensa</span></li>
+          <li><span>Carreiras</span></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul></div>
+        <div class="ftcol"><h4>Recursos</h4><ul>
+          <li><span>Blog</span></li>
+          <li><span>Documentação API</span></li>
+          <li><span>Status da plataforma</span></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><span>Comunidade Discord</span></li>
+        </ul></div>
+        <div class="ftcol"><h4>Legal</h4><ul>
+          <li><span onclick="openM('mt')">Termos de Uso</span></li>
+          <li><span onclick="openM('mp')">Política de Privacidade</span></li>
+          <li><span onclick="openM('ml')">Política LGPD</span></li>
+          <li><span onclick="openM('mck')">Política de Cookies</span></li>
+          <li><span onclick="openM('mcd')">Código de Conduta</span></li>
+          <li><span onclick="openM('mreimb')">Política de Reembolso</span></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="ftbot">
+      <div>© 2025 Competenc Tecnologia Ltda. · CNPJ 00.000.000/0001-00 · Av. Paulista, 0000 · São Paulo/SP</div>
+      <div class="ftbadge">🔒 TLS 1.3 · AES-256 · LGPD</div>
+      <div class="ftbl">
+        <span onclick="openM('mt')">Termos</span>
+        <span onclick="openM('mp')">Privacidade</span>
+        <span onclick="openM('ml')">LGPD</span>
+        <span onclick="openM('mreimb')">Reembolso</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ MODALS ═══ -->
+<div class="mov" id="mt"><div class="modal"><div class="mhdr"><div class="mtitle">⚖️ Termos de Uso</div><button class="mclose" onclick="closeM('mt')">✕</button></div><div class="mbody"><p><strong>Versão 5.0 · Jun/2026 · Competenc Tecnologia Ltda. · CNPJ 00.000.000/0001-00</strong></p><h3>1. Aceitação</h3><p>Ao usar o workspace Competenc você concorda com estes Termos. Contrato vinculante entre o Usuário e Competenc Tecnologia Ltda., São Paulo/SP.</p><h3>2. Serviços</h3><p>Workspace de produção de conteúdo com IA integrada: projetos com calendário; 42 ferramentas de IA via API; biblioteca de Soluções Prontas (formulário simples ou edição avançada de prompt, conforme a solução); Agentes de IA contínuos (24h) e agendados; cursos com certificado digital; programa de afiliados (disponível para assinantes dos planos Creator Pro e Business — comissão de 10% recorrente gerada quando o usuário indicado assina e mantém ativo o plano Creator Pro ou Business; indicações que resultem em assinatura dos planos Starter ou Casual não geram comissão).</p><h3>3. Uso Proibido</h3><p>Proibido: conteúdo falso, fraude em afiliados (incluindo auto-indicação e indicações fictícias), spam, acesso não autorizado, revenda sem autorização, violação de direitos de terceiros, uso de Agentes para envio de spam ou mensagens em massa não solicitadas.</p><h3>4. Planos, Créditos e Reembolso</h3><p>Starter: 100 créditos/7 dias, gratuito, sem acesso a Agentes. Casual: R$37/mês ou R$370/ano, 200 créditos/mês, sem acesso a Agentes. Creator Pro: R$97/mês ou R$970/ano, 500 créditos, até 2 Agentes simultâneos, programa de afiliados conforme cláusula 2. Business: R$797/mês ou R$7.970/ano, 5 seats, 3.000 créditos, até 10 Agentes simultâneos, programa de afiliados conforme cláusula 2. Add-on: +300 créditos R$39. Agentes contínuos têm custo de ativação e manutenção mensal conforme tabela vigente no painel. Garantia de 7 dias conforme CDC (Lei 8.078/90). Após 7 dias, não há reembolso proporcional.</p><h3>5. Responsabilidade</h3><p>Somos intermediários de APIs de terceiros. Responsabilidade limitada a 3 meses de assinatura paga.</p><h3>6. Foro</h3><p>Lei brasileira · Comarca de São Paulo/SP · juridico@competenc.com.br</p></div></div></div>
+
+<div class="mov" id="mp"><div class="modal"><div class="mhdr"><div class="mtitle">🔒 Política de Privacidade</div><button class="mclose" onclick="closeM('mp')">✕</button></div><div class="mbody"><p><strong>Jun/2025 · Controladora: Competenc Tecnologia Ltda. · CNPJ 00.000.000/0001-00</strong></p><h3>1. Dados Coletados</h3><ul><li>Cadastro: nome, e-mail, CPF (afiliados), senha (hash bcrypt)</li><li>Pagamento: token via Stripe (dados completos não armazenados)</li><li>Workspace: projetos, arquivos e assets (propriedade do usuário)</li><li>Uso: logs, ferramentas usadas, créditos consumidos</li></ul><h3>2. Finalidades</h3><p>Prestação do serviço, cobrança, segurança, melhorias da plataforma, cumprimento de obrigações legais.</p><h3>3. Bases Legais (LGPD)</h3><ul><li>Execução de contrato (Art. 7º, V)</li><li>Legítimo interesse (Art. 7º, IX)</li><li>Obrigação legal (Art. 7º, II)</li><li>Consentimento (Art. 7º, I) — marketing</li></ul><h3>4. Segurança</h3><p>TLS 1.3 · AES-256 · MFA · Backups diários · Auditorias trimestrais. Seus projetos são seus — não usamos para treinar IAs.</p><h3>5. Seus Direitos</h3><p>Acesso · Correção · Exportação · Exclusão. Contato: dpo@competenc.com.br · Resposta em até 15 dias úteis.</p></div></div></div>
+
+<div class="mov" id="ml"><div class="modal"><div class="mhdr"><div class="mtitle">🇧🇷 Política LGPD</div><button class="mclose" onclick="closeM('ml')">✕</button></div><div class="mbody"><p>Conformidade total com a <strong>LGPD — Lei 13.709/2018</strong>.</p><h3>DPO — Encarregado de Dados</h3><p>dpo@competenc.com.br · Resposta até 15 dias úteis.</p><h3>Seus Direitos (Art. 18)</h3><ul><li>Confirmação e acesso aos dados</li><li>Correção de dados incorretos</li><li>Eliminação e portabilidade</li><li>Revogação do consentimento</li></ul><h3>Transferência Internacional</h3><p>APIs de IA processam no exterior com cláusulas contratuais padrão aprovadas pela ANPD.</p><h3>Incidentes</h3><p>Notificação à ANPD e titulares em até 2 dias úteis (Art. 48).</p><h3>ANPD</h3><p>Reclamações: www.gov.br/anpd</p></div></div></div>
+
+<div class="mov" id="mck"><div class="modal"><div class="mhdr"><div class="mtitle">🍪 Política de Cookies</div><button class="mclose" onclick="closeM('mck')">✕</button></div><div class="mbody"><h3>Tipos de Cookies</h3><ul><li><strong>Essenciais:</strong> autenticação, sessão. Não desativáveis.</li><li><strong>Funcionais:</strong> preferências. Desativáveis.</li><li><strong>Analíticos:</strong> Plausible Analytics (sem rastreamento cross-site). Desativáveis.</li><li><strong>Marketing:</strong> Google Ads, Meta Pixel. Apenas com consentimento.</li></ul><h3>Gerenciamento</h3><p>Configure em "Privacidade" no seu workspace ou nas configurações do navegador.</p></div></div></div>
+
+<div class="mov" id="mcd"><div class="modal"><div class="mhdr"><div class="mtitle">📋 Código de Conduta</div><button class="mclose" onclick="closeM('mcd')">✕</button></div><div class="mbody"><h3>Comportamentos Esperados</h3><ul><li>Usar o workspace de forma ética e responsável</li><li>Respeitar os membros da comunidade</li></ul><h3>Proibições</h3><ul><li>Conteúdo enganoso ou que viole direitos de terceiros</li><li>Fraude no programa de afiliados</li><li>Burlar créditos ou limites do workspace</li></ul><h3>Consequências</h3><p>Aviso · Suspensão · Cancelamento sem reembolso · Ação legal em casos de fraude.</p></div></div></div>
+
+<div class="mov" id="mreimb"><div class="modal"><div class="mhdr"><div class="mtitle">🛡️ Política de Reembolso</div><button class="mclose" onclick="closeM('mreimb')">✕</button></div><div class="mbody"><h3>Garantia de 7 dias</h3><p>Conforme o Art. 49 do Código de Defesa do Consumidor (Lei 8.078/90), você tem direito a cancelar a compra e receber reembolso integral em até 7 dias corridos da data da assinatura, sem necessidade de justificativa.</p><h3>Como solicitar</h3><p>Envie e-mail para <strong>suporte@competenc.com.br</strong> com assunto "Reembolso" dentro dos primeiros 7 dias. O valor será estornado em até 10 dias úteis no mesmo meio de pagamento.</p><h3>Após 7 dias</h3><p>Não há reembolso proporcional após o período de garantia. Você pode cancelar a renovação automática a qualquer momento pelo painel do workspace.</p><h3>Exceções</h3><p>O plano Starter (gratuito) não é elegível a reembolso por não haver cobrança. Add-ons de créditos não são reembolsáveis após utilização.</p><h3>Contato</h3><p>suporte@competenc.com.br · Resposta em até 24h úteis.</p></div></div></div>
+
+<div class="mov" id="maff"><div class="modal" style="max-width:640px"><div class="mhdr"><div class="mtitle">🔗 Programa de Afiliados</div><button class="mclose" onclick="closeM('maff')">✕</button></div><div class="mbody">
+  <div style="background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.2);border-radius:10px;padding:.85rem;margin-bottom:1rem;font-size:.8rem;color:var(--cy)">🔵 Disponível para assinantes Pro e Business · <strong>10% de comissão recorrente</strong> · PIX automático todo dia 5</div>
+  <div style="background:rgba(107,76,224,.08);border:1px solid rgba(107,76,224,.25);border-radius:10px;padding:.85rem;margin-bottom:1.5rem;font-size:.79rem;color:var(--tx);line-height:1.6">⚠️ <strong>Regra importante:</strong> a comissão só é gerada quando a pessoa que você indicou assina o <strong>plano Creator Pro ou Business</strong> — indicações que assinam Starter ou Casual não geram comissão. O repasse de 10% é automático e recorrente: enquanto seu indicado mantiver o plano ativo, você recebe todo mês, direto na sua chave PIX.<br><br><em>Exemplos: indicado assina o Pro (R$97/mês) → você recebe R$9,70/mês. Indicado assina o Business (R$797/mês) → você recebe R$79,70/mês. Em ambos os casos, automaticamente, enquanto a assinatura continuar ativa.</em></div>
+  <div style="display:flex;flex-direction:column;gap:.9rem">
+    <div class="fg"><label class="fl">Nome completo</label><input class="fi" type="text" placeholder="Seu nome completo"></div>
+    <div class="frow">
+      <div class="fg"><label class="fl">CPF</label><input class="fi" type="text" placeholder="000.000.000-00"></div>
+      <div class="fg"><label class="fl">WhatsApp</label><input class="fi" type="text" placeholder="(11) 9 0000-0000"></div>
+    </div>
+    <div class="fg"><label class="fl">E-mail da conta Competenc</label><input class="fi" type="email" placeholder="seu@email.com"></div>
+    <div class="bksec">
+      <h5>🏦 Dados bancários para receber via PIX</h5>
+      <div class="frow">
+        <div class="fg"><label class="fl">Tipo de chave PIX</label><select class="fsel"><option>CPF</option><option>E-mail</option><option>Telefone</option><option>Chave aleatória</option></select></div>
+        <div class="fg"><label class="fl">Chave PIX</label><input class="fi" type="text" placeholder="Sua chave PIX"></div>
+      </div>
+      <div class="frow">
+        <div class="fg"><label class="fl">Banco</label><select class="fsel"><option>Nubank</option><option>Itaú</option><option>Bradesco</option><option>Caixa</option><option>Banco do Brasil</option><option>Inter</option><option>C6 Bank</option><option>Outro</option></select></div>
+        <div class="fg"><label class="fl">Tipo de conta</label><select class="fsel"><option>Conta corrente</option><option>Conta poupança</option><option>Conta de pagamento</option></select></div>
+      </div>
+    </div>
+    <div class="finfo">✅ PIX automático todo dia 5 · Mínimo R$50 · Rastreamento em tempo real<br>⚠️ Fraude ou auto-indicação = cancelamento imediato</div>
+    <button class="fsub" onclick="closeM('maff');alert('Cadastro enviado! Link de afiliado em até 24h.')">Ativar meu link de afiliado →</button>
+  </div>
+</div></div></div>
+
+<div class="mov" id="ms"><div class="modal" style="max-width:510px"><div class="mhdr"><div class="mtitle">🤝 Contato Comercial</div><button class="mclose" onclick="closeM('ms')">✕</button></div><div class="mbody"><div style="display:flex;flex-direction:column;gap:.82rem"><div><label class="fl">Nome</label><input class="fi" type="text" placeholder="Nome completo"></div><div><label class="fl">E-mail corporativo</label><input class="fi" type="email" placeholder="voce@empresa.com"></div><div><label class="fl">Empresa</label><input class="fi" type="text" placeholder="Nome da empresa"></div><div><label class="fl">Interesse</label><select class="fsel"><option>Patrocínio Diamond</option><option>Patrocínio Gold</option><option>Patrocínio Silver</option><option>Pacote personalizado</option></select></div><div><label class="fl">Mensagem</label><textarea class="fi" style="resize:vertical;min-height:75px" placeholder="Seus objetivos..."></textarea></div><button class="fsub" onclick="closeM('ms')">Enviar →</button></div></div></div></div>
+
+<div class="mov" id="mc"><div class="modal" style="max-width:510px"><div class="mhdr"><div class="mtitle">📧 Fale com o Time</div><button class="mclose" onclick="closeM('mc')">✕</button></div><div class="mbody"><div style="display:flex;flex-direction:column;gap:.82rem"><div><label class="fl">Nome</label><input class="fi" type="text" placeholder="Seu nome"></div><div><label class="fl">E-mail</label><input class="fi" type="email" placeholder="seu@email.com"></div><div><label class="fl">Assunto</label><select class="fsel"><option>Dúvida sobre o workspace</option><option>Suporte técnico</option><option>Comercial</option><option>Jurídico / LGPD</option><option>Reembolso</option><option>Outro</option></select></div><div><label class="fl">Mensagem</label><textarea class="fi" style="resize:vertical;min-height:90px" placeholder="Como podemos ajudar?"></textarea></div><button class="fsub" onclick="closeM('mc')">Enviar →</button></div></div></div></div>
+
+<div class="mov" id="mab"><div class="modal" style="max-width:570px"><div class="mhdr"><div class="mtitle">🚀 Sobre a Competenc</div><button class="mclose" onclick="closeM('mab')">✕</button></div><div class="mbody"><h3>Nossa missão</h3><p>Criar o workspace de IA mais completo para criadores de conteúdo do Brasil — ferramentas de IA, gestão de projetos, cursos com certificado digital e afiliados em uma única plataforma acessível.</p><h3>Informações legais</h3><p>Competenc Tecnologia Ltda. · CNPJ: 00.000.000/0001-00<br>Av. Paulista, 0000 · São Paulo/SP · CEP 01310-100<br>contato@competenc.com.br</p><h3>Conformidade</h3><p>✅ LGPD compliant · ✅ CDC compliant · ✅ Marco Civil da Internet · ✅ SSL/TLS certificado</p></div></div></div>
+
+<div class="mov" id="mtool"><div class="modal" style="max-width:480px"><div class="mhdr"><div class="mtitle" id="mtool-title">Ferramenta</div><button class="mclose" onclick="closeM('mtool')">✕</button></div><div class="mbody"><div class="tool-tags" id="mtool-tags" style="margin-bottom:1rem"></div><p id="mtool-desc"></p><p style="margin-top:1.2rem;font-size:.78rem;color:var(--mt2)" id="mtool-plan"></p><button class="fsub" style="margin-top:1.3rem" onclick="closeM('mtool');openLeadPopup()">Usar agora →</button></div></div></div>
+
+<div class="mov" id="mflag-enxuga"><div class="modal"><div class="mhdr"><div class="mtitle">📈 Enxuga e cresce</div><button class="mclose" onclick="closeM('mflag-enxuga')">✕</button></div><div class="mbody"><h3>Como funciona</h3><p>Conectamos seus extratos e assinaturas para mapear onde o dinheiro está vazando: ferramentas duplicadas, assinaturas esquecidas e gastos fora do padrão do seu negócio.</p><h3>O que você recebe</h3><ul><li>Diagnóstico da economia mensal encontrada</li><li>Sugestão de realocação do valor economizado (ex: anúncios, estoque, reserva)</li><li>Alerta quando surgir um gasto fora do padrão</li></ul><p style="margin-top:1rem;font-size:.78rem;color:var(--mt2)">Disponível a partir do diagnóstico inicial de 4 perguntas.</p></div></div></div>
+
+<div class="mov" id="mflag-dados"><div class="modal"><div class="mhdr"><div class="mtitle">📊 Dados sem complicação</div><button class="mclose" onclick="closeM('mflag-dados')">✕</button></div><div class="mbody"><h3>Como funciona</h3><p>Suba sua planilha de vendas, estoque ou financeiro do jeito que ela estiver — sem formatar nada. A IA organiza, cruza os dados e devolve um resumo em português simples, sem jargão.</p><h3>O que você recebe</h3><ul><li>Resumo executivo automático toda semana</li><li>Alertas de produtos parados ou vendas em queda</li><li>Painel visual sem precisar aprender Excel avançado</li></ul><p style="margin-top:1rem;font-size:.78rem;color:var(--mt2)">Funciona com planilhas exportadas de qualquer sistema de vendas.</p></div></div></div>
+
+<div class="mov" id="mpr"><div class="modal" style="max-width:510px"><div class="mhdr"><div class="mtitle">📰 Kit de Imprensa</div><button class="mclose" onclick="closeM('mpr')">✕</button></div><div class="mbody"><h3>Materiais disponíveis</h3><ul><li>Logotipo SVG/PNG dark/light</li><li>Screenshots do workspace</li><li>Fact sheet com dados e métricas</li><li>Releases e comunicados oficiais</li></ul><h3>Contato</h3><p>imprensa@competenc.com.br · Resposta em até 24h úteis</p><p style="margin-top:1rem;font-size:.8rem;background:var(--sf);border-radius:8px;padding:.75rem;color:var(--mt)">Ao citar: <strong style="color:var(--tx)">"Competenc"</strong> — <em>"workspace de IA para criadores de conteúdo do Brasil"</em>.</p></div></div></div>
+
+<script>
+// NAV
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('sc',scrollY>20));
+function toggleM(){document.getElementById('mnav').classList.toggle('op')}
+
+// MODALS
+function openM(id){document.getElementById(id).classList.add('op')}
+function closeM(id){document.getElementById(id).classList.remove('op')}
+document.querySelectorAll('.mov').forEach(o=>o.addEventListener('click',function(e){if(e.target===this)this.classList.remove('op')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.mov.op').forEach(m=>m.classList.remove('op'))});
+
+// FAQ
+function tF(btn){const i=btn.parentElement;document.querySelectorAll('.fitem').forEach(x=>{if(x!==i)x.classList.remove('op')});i.classList.toggle('op')}
+
+// COOKIE BANNER
+function acceptCookies(){document.getElementById('cookie-banner').style.display='none';localStorage.setItem('qf_cookies','accepted')}
+function refuseCookies(){document.getElementById('cookie-banner').style.display='none';localStorage.setItem('qf_cookies','essential')}
+if(localStorage.getItem('qf_cookies'))document.getElementById('cookie-banner').style.display='none';
+
+// LEAD POPUP
+let leadShown = false;
+function openLeadPopup(){document.getElementById('lead-popup').classList.add('show')}
+function closeLeadPopup(){document.getElementById('lead-popup').classList.remove('show');leadShown=true;localStorage.setItem('qf_lead_shown','1')}
+function submitLead(){
+  const nome=document.getElementById('lp-nome').value.trim();
+  const email=document.getElementById('lp-email').value.trim();
+  if(!email){alert('Por favor insira seu e-mail.');return}
+  closeLeadPopup();
+  alert('🎉 Acesso liberado, '+nome+'!\n\nSeus 100 créditos já estão disponíveis.\nVerifique seu e-mail: '+email);
+  // Aqui integrar com N8N/Brevo para enviar e-mail de boas-vindas
+}
+// Mostrar popup após 40 segundos se não viu antes
+if(!localStorage.getItem('qf_lead_shown')){
+  setTimeout(()=>{if(!leadShown)openLeadPopup()},40000);
+}
+// Exit intent
+document.addEventListener('mouseleave',e=>{
+  if(e.clientY<0&&!leadShown&&!localStorage.getItem('qf_lead_shown')){
+    openLeadPopup();leadShown=true;
+  }
+});
+
+// COUNTER ANIMATION
+function animateCounter(id,target,suffix=''){
+  const el=document.getElementById(id);
+  if(!el)return;
+  let current=0;
+  const step=target/60;
+  const timer=setInterval(()=>{
+    current=Math.min(current+step,target);
+    el.textContent=Math.round(current).toLocaleString('pt-BR')+(suffix);
+    if(current>=target)clearInterval(timer);
+  },25);
+}
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      animateCounter('c1',248,'');
+      animateCounter('c2',42,'+');
+      animateCounter('c3',312,'');
+      animateCounter('c4',99,'%');
+      observer.disconnect();
+    }
+  });
+},{threshold:.3});
+const statsEl=document.querySelector('.stats-sec');
+if(statsEl)observer.observe(statsEl);
+
+// TOOLS
+const TOOLS=[
+  {n:'GPT-4o',c:'llm',col:'#10a37f',s:'Linguagem'},{n:'Claude 3.5',c:'llm',col:'#7B5CF5',s:'Linguagem'},
+  {n:'Gemini Pro',c:'llm',col:'#4285F4',s:'Linguagem'},{n:'Llama 3.1',c:'llm',col:'#FF6B35',s:'Linguagem'},
+  {n:'Mistral',c:'llm',col:'#FF7A00',s:'Linguagem'},{n:'Perplexity',c:'llm',col:'#20B2AA',s:'Linguagem'},
+  {n:'DeepSeek',c:'llm',col:'#6C5CE7',s:'Linguagem'},{n:'Cohere',c:'llm',col:'#39C0BA',s:'Linguagem'},
+  {n:'Groq',c:'llm',col:'#F05A28',s:'Linguagem'},{n:'Qwen',c:'llm',col:'#1B4FD8',s:'Linguagem'},
+  {n:'GPT-4o Mini',c:'llm',col:'#10a37f',s:'Linguagem'},{n:'Gemini Flash',c:'llm',col:'#34A853',s:'Linguagem'},
+  {n:'Runway Gen-3',c:'video',col:'#00D4FF',s:'Vídeo'},{n:'Kling AI',c:'video',col:'#8B5CF6',s:'Vídeo'},
+  {n:'HeyGen Avatar',c:'video',col:'#EC4899',s:'Vídeo'},{n:'Sora',c:'video',col:'#10a37f',s:'Vídeo'},
+  {n:'Pika Labs',c:'video',col:'#6366F1',s:'Vídeo'},{n:'Stable Video',c:'video',col:'#F59E0B',s:'Vídeo'},
+  {n:'Luma AI',c:'video',col:'#14B8A6',s:'Vídeo'},
+  {n:'ElevenLabs',c:'voice',col:'#00F5A0',s:'Voz'},{n:'Whisper',c:'voice',col:'#10a37f',s:'Áudio'},
+  {n:'Suno AI',c:'voice',col:'#F97316',s:'Música'},{n:'PlayHT',c:'voice',col:'#A855F7',s:'Voz'},
+  {n:'Murf AI',c:'voice',col:'#06B6D4',s:'Voz'},
+  {n:'DALL-E 3',c:'image',col:'#F5A623',s:'Imagem'},{n:'Flux Schnell',c:'image',col:'#7B5CF5',s:'Imagem'},
+  {n:'Stable Diffusion',c:'image',col:'#EC4899',s:'Imagem'},{n:'Midjourney',c:'image',col:'#6366F1',s:'Imagem'},
+  {n:'Ideogram',c:'image',col:'#14B8A6',s:'Imagem'},{n:'Adobe Firefly',c:'image',col:'#F05A28',s:'Imagem'},
+  {n:'Canva IA',c:'image',col:'#00C4CC',s:'Imagem'},{n:'Leonardo AI',c:'image',col:'#8B5CF6',s:'Imagem'},
+  {n:'Gerador Roteiros',c:'seo',col:'#7B5CF5',s:'Creator'},{n:'SEO YouTube',c:'seo',col:'#EF4444',s:'Creator'},
+  {n:'Thumbnail IA',c:'seo',col:'#F5A623',s:'Creator'},{n:'Repurposing',c:'seo',col:'#00D4FF',s:'Creator'},
+  {n:'Clone de Voz',c:'seo',col:'#00F5A0',s:'Creator'},{n:'Análise Canal',c:'seo',col:'#EF4444',s:'Creator'},
+  {n:'Zapier IA',c:'auto',col:'#FF4A00',s:'Automação'},{n:'Make',c:'auto',col:'#7B5CF5',s:'Automação'},
+  {n:'N8N',c:'auto',col:'#EA4B71',s:'Automação'},{n:'Webhook Engine',c:'auto',col:'#06B6D4',s:'Automação'},
+];
+function renderT(cat){
+  const g=cat==='all'?TOOLS:TOOLS.filter(t=>t.c===cat);
+  document.getElementById('tgrid').innerHTML=g.map(t=>`<div class="tchip"><span class="tcdot" style="background:${t.col}"></span><div><div class="tcn">${t.n}</div><div class="tcs">${t.s}</div></div></div>`).join('');
+}
+function ft(cat,el){document.querySelectorAll('#cpills .cpp').forEach(p=>p.classList.remove('act'));el.classList.add('act');renderT(cat);}
+renderT('all');
+
+const SOLUTIONS=[
+  {n:'Legenda para Instagram',c:'redes',cr:3,niv:'simples',d:'Tema → 3 legendas + hashtags'},
+  {n:'Ideias de conteúdo da semana',c:'redes',cr:5,niv:'simples',d:'Seu nicho → 7 ideias de posts'},
+  {n:'Pacote completo de post',c:'redes',cr:19,niv:'avancado',d:'Tema → legenda + imagem + variações'},
+  {n:'Vídeo Short do zero',c:'redes',cr:95,niv:'avancado',d:'Assunto → roteiro + narração + vídeo'},
+  {n:'Responder cliente chateado',c:'atendimento',cr:4,niv:'simples',d:'Cole a mensagem → resposta pronta'},
+  {n:'Cobrança educada',c:'atendimento',cr:2,niv:'simples',d:'Nome + valor → mensagem pronta'},
+  {n:'Agente de WhatsApp 24h',c:'atendimento',cr:30,niv:'avancado',d:'5 perguntas → agente contínuo ativo'},
+  {n:'Descrição de produto',c:'vendas',cr:4,niv:'simples',d:'Nome + características → texto pronto'},
+  {n:'Anúncio Google/Meta',c:'vendas',cr:3,niv:'simples',d:'Produto + público → 3 variações'},
+  {n:'Página de vendas completa',c:'vendas',cr:45,niv:'avancado',d:'Produto + preço → landing page pronta'},
+  {n:'Campanha de e-mail (5 e-mails)',c:'vendas',cr:22,niv:'avancado',d:'Produto → sequência completa'},
+  {n:'Plano de aula em 5 minutos',c:'cursos',cr:4,niv:'simples',d:'Tema + duração → estrutura pronta'},
+  {n:'Quiz de fixação automático',c:'cursos',cr:5,niv:'simples',d:'Cole o conteúdo → 10 perguntas'},
+  {n:'Módulo de curso completo',c:'cursos',cr:60,niv:'avancado',d:'Tema → aula + slides + narração'},
+  {n:'Curso inteiro estruturado',c:'cursos',cr:140,niv:'avancado',d:'Tema → estrutura + módulo 1 pronto'},
+  {n:'Resumir documento longo',c:'produtividade',cr:5,niv:'simples',d:'Cole o texto → resumo em bullets'},
+  {n:'Transcrever áudio',c:'produtividade',cr:3,niv:'simples',d:'Suba o áudio → texto transcrito'},
+  {n:'Ata de reunião automática',c:'produtividade',cr:18,niv:'avancado',d:'Áudio → ata + tarefas com donos'},
+  {n:'Plano de negócio simplificado',c:'produtividade',cr:35,niv:'avancado',d:'Ideia → plano completo'},
+];
+function renderS(cat){
+  const g=cat==='all'?SOLUTIONS:SOLUTIONS.filter(s=>s.c===cat);
+  document.getElementById('sgrid').innerHTML=g.map(s=>{
+    const nivLbl = s.niv==='simples' ? 'Formulário' : 'Avançado';
+    const nivCol = s.niv==='simples' ? 'var(--gn)' : 'var(--am)';
+    return `<div class="tchip" style="flex-direction:column;align-items:flex-start;gap:.3rem;min-height:88px">
+      <div style="display:flex;justify-content:space-between;width:100%;align-items:center">
+        <span class="tcn" style="font-size:.74rem">${s.n}</span>
+        <span style="font-size:.58rem;font-weight:700;color:${nivCol}">${nivLbl}</span>
+      </div>
+      <div class="tcs" style="font-size:.66rem;line-height:1.4">${s.d}</div>
+      <div style="font-size:.64rem;color:var(--cy);font-weight:600;margin-top:.15rem">${s.cr} créditos</div>
+    </div>`;
+  }).join('');
+}
+function ftSol(cat,el){document.querySelectorAll('#spills .cpp').forEach(p=>p.classList.remove('act'));el.classList.add('act');renderS(cat);}
+renderS('all');
+
+function setBilling(modo){
+  document.getElementById('bt-mensal').classList.toggle('act', modo==='mensal');
+  document.getElementById('bt-anual').classList.toggle('act', modo==='anual');
+  document.querySelectorAll('.ppr-val').forEach(el=>{
+    el.textContent = modo==='anual' ? el.dataset.a : el.dataset.m;
+  });
+  document.querySelectorAll('.ppr-per').forEach(el=>{
+    el.textContent = modo==='anual' ? '/mês*' : '/mês';
+  });
+  document.querySelectorAll('.ppr-anual-note').forEach(el=>{
+    el.style.display = modo==='anual' ? 'block' : 'none';
+  });
+  const csBtn = document.querySelector('.cs-btn-price');
+  const proBtn = document.querySelector('.pro-btn-price');
+  if(csBtn) csBtn.textContent = modo==='anual' ? 'R$370/ano' : 'R$37/mês';
+  if(proBtn) proBtn.textContent = modo==='anual' ? 'R$970/ano' : 'R$97/mês';
+}
+
+// FERRAMENTAS — CARROSSEL POR CATEGORIA
+const TOOL_CATS=[
+  {name:'Automação', tools:[
+    {n:'Robotizap',tags:['Atendimento','IA'],d:'Responde clientes no WhatsApp automaticamente 24h',plan:'pro'},
+    {n:'Hub de Frete',tags:['Logística','IA'],d:'Compara frete de transportadoras em segundos',plan:'casual'},
+  ]},
+  {name:'Financeiro', tools:[
+    {n:'Preço Certo',tags:['Financeiro'],d:'Calcula o preço ideal considerando custo e concorrência',plan:'starter'},
+    {n:'Fluxo de Caixa Simples',tags:['Financeiro'],d:'Veja se o mês fecha no azul sem precisar de Excel',plan:'starter'},
+    {n:'Calendário Fiscal MEI/ME',tags:['Financeiro','Compliance'],d:'Nunca mais perca prazo de DAS ou declaração',plan:'casual'},
+  ]},
+  {name:'Vendas e Clientes', tools:[
+    {n:'Repescagem',tags:['Vendas','IA'],d:'Reative clientes inativos com mensagens personalizadas',plan:'pro'},
+    {n:'Vitrine Virtual',tags:['Vendas'],d:'Catálogo de produtos pronto para Instagram e WhatsApp',plan:'casual'},
+  ]},
+  {name:'Inteligência de Mercado', tools:[
+    {n:'Radar de Concorrência',tags:['Mercado','IA'],d:'Monitore preços e promoções da concorrência',plan:'pro'},
+    {n:'Raio-X do Negócio',tags:['Diagnóstico','IA'],d:'Descubra os 3 maiores gargalos do seu negócio em 5 minutos',plan:'starter'},
+  ]},
+  {name:'Presença Digital', tools:[
+    {n:'Google Turbo',tags:['Marketing','IA'],d:'Responde avaliações e sugere posts automaticamente',plan:'casual'},
+  ]},
+  {name:'Jurídico', tools:[
+    {n:'Contrato Rápido',tags:['Jurídico'],d:'Gera contratos e recibos simples para pequenos negócios',plan:'starter'},
+  ]},
+];
+const PLAN_LABEL={starter:'Starter',casual:'Casual',pro:'Pro',business:'Business'};
+const TC_TOTAL_PAGES=TOOL_CATS.length+1; // +1 = página final de consultoria
+let tcPage=0;
+
+function tcRenderCard(t,ci,ti){
+  const tagsHtml=t.tags.map(tag=>`<span class="tool-tag${tag==='IA'?' ia':''}">${tag}</span>`).join('');
+  return `<div class="tool-card">
+    <span class="tool-plan ${t.plan}">${PLAN_LABEL[t.plan]}</span>
+    <div class="tool-tags">${tagsHtml}</div>
+    <div class="tool-name">${t.n}</div>
+    <p class="tool-desc">${t.d}</p>
+    <div class="tool-btns">
+      <button class="tool-btn-solid" onclick="openLeadPopup()">Usar agora</button>
+      <button class="tool-btn-ghost" onclick="openToolModal(${ci},${ti})">Ver como funciona</button>
+    </div>
+  </div>`;
+}
+function tcRenderTrack(){
+  let html=TOOL_CATS.map((cat,ci)=>`<div class="tc-page">${cat.tools.map((t,ti)=>tcRenderCard(t,ci,ti)).join('')}</div>`).join('');
+  html+=`<div class="tc-page"><div class="tool-cta-card">
+    <h3>Não achou o que precisa?</h3>
+    <p>Peça consultoria personalizada direto com o fundador.</p>
+    <a class="tool-cta-btn" href="/consultoria.html">Pedir consultoria personalizada →</a>
+  </div></div>`;
+  document.getElementById('tc-track').innerHTML=html;
+  document.getElementById('tc-dots').innerHTML=Array.from({length:TC_TOTAL_PAGES}).map((_,i)=>`<button class="tc-dot" onclick="tcGoTo(${i})" aria-label="Ir para página ${i+1}"></button>`).join('');
+}
+function tcUpdate(){
+  document.getElementById('tc-track').style.transform=`translateX(-${tcPage*100}%)`;
+  document.querySelectorAll('.tc-dot').forEach((d,i)=>d.classList.toggle('act',i===tcPage));
+  const isLast=tcPage===TOOL_CATS.length;
+  document.getElementById('tc-catname').textContent=isLast?'Consultoria':TOOL_CATS[tcPage].name;
+  document.getElementById('tc-catcount').textContent=`${tcPage+1} / ${TC_TOTAL_PAGES}`;
+  document.querySelector('.tc-prev').disabled=tcPage===0;
+  document.querySelector('.tc-next').disabled=tcPage===TC_TOTAL_PAGES-1;
+}
+function tcNav(dir){tcPage=Math.min(Math.max(tcPage+dir,0),TC_TOTAL_PAGES-1);tcUpdate();}
+function tcGoTo(i){tcPage=i;tcUpdate();}
+function openToolModal(ci,ti){
+  const t=TOOL_CATS[ci].tools[ti];
+  document.getElementById('mtool-title').textContent=t.n;
+  document.getElementById('mtool-tags').innerHTML=t.tags.map(tag=>`<span class="tool-tag${tag==='IA'?' ia':''}">${tag}</span>`).join('');
+  document.getElementById('mtool-desc').textContent=t.d;
+  document.getElementById('mtool-plan').textContent='Disponível a partir do plano '+PLAN_LABEL[t.plan];
+  openM('mtool');
+}
+tcRenderTrack();
+tcUpdate();
+</script>
+</body>
+</html>

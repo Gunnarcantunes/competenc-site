@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnóstico Competenc — Descubra seu workspace ideal</title>
+<meta name="description" content="Responda 4 perguntas rápidas e receba um workspace de ferramentas de IA personalizado para o seu negócio.">
+<meta name="robots" content="noindex, follow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0D0D1A;--bg2:#1A1A2E;--bg3:#22223A;--sf:#282840;--bd:#33334F;--bd2:#40405F;--pu:#6B4CE0;--pu2:#8B6FE3;--pu3:#AB97E7;--cy:#00D4FF;--gn:#00A67E;--am:#F5A623;--rd:#F5455A;--tx:#F0F0FA;--mt:#8B8FAE;--mt2:#6B6F8E;--fd:'Syne',sans-serif;--fb:'Inter',sans-serif}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--tx);font-family:var(--fb);font-size:16px;line-height:1.6;min-height:100vh}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--bd2);border-radius:3px}
+
+/* HEADER */
+.dq-header{position:sticky;top:0;z-index:100;background:rgba(13,13,26,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.dq-logo{display:flex;align-items:center;gap:.55rem;font-family:var(--fd);font-weight:800;font-size:1.05rem}
+.dq-logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--pu),var(--cy));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;color:#fff;flex-shrink:0}
+.dq-logo span{color:var(--pu2)}
+.dq-exit{font-size:.8rem;color:var(--mt);border:1px solid var(--bd);border-radius:8px;padding:.42rem .9rem;transition:all .2s}
+.dq-exit:hover{color:var(--tx);border-color:var(--pu)}
+
+/* PROGRESS */
+.dq-progress-wrap{max-width:640px;margin:0 auto;padding:1.6rem 1.5rem 0}
+.dq-progress-lbl{display:flex;justify-content:space-between;font-size:.72rem;color:var(--mt2);margin-bottom:.5rem;text-transform:uppercase;letter-spacing:.06em}
+.dq-progress-bar{height:6px;background:var(--sf);border-radius:100px;overflow:hidden}
+.dq-progress-fill{height:100%;background:linear-gradient(90deg,var(--pu),var(--cy));border-radius:100px;transition:width .4s ease}
+
+/* MAIN / STEPS */
+.dq-main{max-width:640px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+.dq-step{display:none;animation:dqIn .35s ease}
+.dq-step.active{display:block}
+@keyframes dqIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.dq-back{display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--mt);cursor:pointer;margin-bottom:1.3rem}
+.dq-back:hover{color:var(--tx)}
+.dq-q-eyebrow{font-size:.7rem;text-transform:uppercase;letter-spacing:.15em;color:var(--pu2);font-weight:600;margin-bottom:.8rem}
+.dq-q-title{font-family:var(--fd);font-weight:800;font-size:clamp(1.5rem,3.5vw,2.1rem);line-height:1.15;letter-spacing:-.5px;margin-bottom:2rem}
+.dq-options{display:flex;flex-direction:column;gap:.8rem}
+.dq-opt{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;background:var(--bg2);border:1px solid var(--bd);border-radius:14px;padding:1.1rem 1.3rem;cursor:pointer;transition:all .2s;text-align:left;color:var(--tx);font-family:var(--fb)}
+.dq-opt:hover{border-color:var(--pu);background:rgba(107,76,224,.08)}
+.dq-opt.sel{border-color:var(--pu);background:rgba(107,76,224,.14)}
+.dq-opt-txt{font-size:.95rem;font-weight:500}
+.dq-opt-check{width:22px;height:22px;border-radius:50%;border:2px solid var(--bd2);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:.7rem;color:#fff;transition:all .2s}
+.dq-opt.sel .dq-opt-check{border-color:var(--pu);background:var(--pu)}
+.dq-opt.sel .dq-opt-check::after{content:'✓'}
+
+/* RESULT */
+.dq-result-hero{text-align:center;margin-bottom:2.5rem}
+.dq-result-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(0,166,126,.12);border:1px solid rgba(0,166,126,.3);border-radius:100px;padding:.4rem 1.1rem;font-size:.78rem;color:var(--gn);font-weight:600;margin-bottom:1.3rem}
+.dq-result-title{font-family:var(--fd);font-weight:800;font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-1px;margin-bottom:.8rem}
+.dq-result-sub{color:var(--mt);font-size:.92rem;line-height:1.7;max-width:520px;margin:0 auto}
+.dq-result-sub strong{color:var(--tx)}
+
+/* TOOL CARDS (mesmo padrão visual da home) */
+.dq-tools{display:flex;flex-direction:column;gap:1rem;margin-bottom:2.2rem}
+.tool-card{position:relative;background:var(--bg2);border:1px solid var(--bd);border-radius:18px;padding:1.5rem 1.6rem;transition:border-color .2s}
+.tool-card:hover{border-color:var(--bd2)}
+.tool-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem}
+.tool-tag{font-size:.66rem;font-weight:600;padding:.22rem .62rem;border-radius:100px;background:var(--sf);border:1px solid var(--bd);color:var(--mt)}
+.tool-tag.ia{background:rgba(107,76,224,.15);border-color:rgba(107,76,224,.3);color:var(--pu2)}
+.tool-name{font-family:var(--fd);font-weight:700;font-size:1.05rem;margin-bottom:.4rem}
+.tool-desc{font-size:.83rem;color:var(--mt);line-height:1.55;margin-bottom:1.1rem}
+.tool-btns{display:flex;gap:.6rem}
+.tool-btn-solid{flex:1;background:var(--pu);color:#fff;border:none;border-radius:10px;padding:.65rem;font-size:.79rem;font-weight:600;cursor:pointer;transition:opacity .2s;font-family:var(--fb)}
+.tool-btn-solid:hover{opacity:.87}
+.tool-btn-ghost{flex:1;background:transparent;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:.65rem;font-size:.79rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:var(--fb)}
+.tool-btn-ghost:hover{border-color:var(--pu);color:var(--pu2)}
+.tool-plan{position:absolute;top:-9px;right:16px;font-size:.6rem;font-weight:700;padding:.16rem .55rem;border-radius:100px;letter-spacing:.02em}
+.tool-plan.starter{background:var(--bg3);border:1px solid var(--bd2);color:var(--mt)}
+.tool-plan.casual{background:rgba(0,166,126,.15);border:1px solid rgba(0,166,126,.35);color:var(--gn)}
+.tool-plan.pro{background:rgba(107,76,224,.18);border:1px solid rgba(107,76,224,.4);color:var(--pu2)}
+
+/* CTA FINAL */
+.dq-cta-main{background:var(--pu);color:#fff;border:none;border-radius:12px;padding:1rem;width:100%;font-size:.95rem;font-weight:700;cursor:pointer;transition:all .2s;margin-bottom:.9rem;font-family:var(--fb)}
+.dq-cta-main:hover{opacity:.88;transform:translateY(-2px)}
+.dq-cta-sub{text-align:center;font-size:.76rem;color:var(--mt2)}
+
+/* CONSULTORIA — destaque para "mais de 20 pessoas" */
+.dq-consult-box{margin-top:1.8rem;background:linear-gradient(135deg,rgba(0,212,255,.12),rgba(107,76,224,.1));border:1px solid rgba(0,212,255,.3);border-radius:16px;padding:1.5rem;text-align:center}
+.dq-consult-box p{font-size:.85rem;color:var(--mt);margin-bottom:1rem}
+.dq-consult-btn{display:inline-block;background:transparent;border:1px solid var(--cy);color:var(--cy);padding:.75rem 1.5rem;border-radius:10px;font-weight:700;font-size:.85rem;transition:all .2s}
+.dq-consult-btn:hover{background:rgba(0,212,255,.12)}
+
+/* MODAL — detalhe de ferramenta */
+.mov{display:none;position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.76);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:1rem}
+.mov.op{display:flex}
+.modal{background:var(--bg2);border:1px solid var(--bd);border-radius:20px;max-width:460px;width:100%;max-height:88vh;display:flex;flex-direction:column}
+.mhdr{padding:1.3rem 1.6rem;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;flex-shrink:0}
+.mtitle{font-family:var(--fd);font-weight:700;font-size:1.05rem}
+.mclose{width:29px;height:29px;border-radius:8px;background:var(--sf);border:none;color:var(--mt);cursor:pointer;font-size:.95rem;display:flex;align-items:center;justify-content:center}
+.mclose:hover{background:var(--bd);color:var(--tx)}
+.mbody{padding:1.6rem;overflow-y:auto;font-size:.86rem;color:var(--mt);line-height:1.75}
+
+@media(max-width:480px){.dq-header{padding:.85rem 1.1rem}}
+</style>
+</head>
+<body>
+
+<header class="dq-header">
+  <a class="dq-logo" href="index.html"><div class="dq-logo-mark">C</div>Compet<span>enc</span></a>
+  <a class="dq-exit" href="index.html">Sair do diagnóstico</a>
+</header>
+
+<div class="dq-progress-wrap" id="dq-progress-wrap">
+  <div class="dq-progress-lbl"><span id="dq-step-lbl">Pergunta 1 de 4</span><span id="dq-step-pct">25%</span></div>
+  <div class="dq-progress-bar"><div class="dq-progress-fill" id="dq-progress-fill" style="width:25%"></div></div>
+</div>
+
+<main class="dq-main">
+
+  <!-- PERGUNTA 1 -->
+  <section class="dq-step active" data-step="1">
+    <div class="dq-q-eyebrow">Diagnóstico · 1 de 4</div>
+    <h1 class="dq-q-title">Qual desses melhor descreve seu negócio?</h1>
+    <div class="dq-options">
+      <button class="dq-opt" onclick="dqAnswer(1,'lojafisica',this)"><span class="dq-opt-txt">🏬 Loja física/online</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(1,'servico',this)"><span class="dq-opt-txt">🧰 Prestador de serviço</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(1,'restaurante',this)"><span class="dq-opt-txt">🍽️ Restaurante/alimentação</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(1,'autonomo',this)"><span class="dq-opt-txt">🧑‍💻 Profissional autônomo</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(1,'industria',this)"><span class="dq-opt-txt">🏭 Indústria/produção</span><span class="dq-opt-check"></span></button>
+    </div>
+  </section>
+
+  <!-- PERGUNTA 2 -->
+  <section class="dq-step" data-step="2">
+    <span class="dq-back" onclick="dqBack()">‹ Voltar</span>
+    <div class="dq-q-eyebrow">Diagnóstico · 2 de 4</div>
+    <h1 class="dq-q-title">O que mais rouba seu tempo ou trava seu crescimento hoje?</h1>
+    <div class="dq-options">
+      <button class="dq-opt" onclick="dqAnswer(2,'atendimento',this)"><span class="dq-opt-txt">💬 Atendimento</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(2,'dinheiro',this)"><span class="dq-opt-txt">💰 Gastos/dinheiro</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(2,'conteudo',this)"><span class="dq-opt-txt">📱 Conteúdo/redes sociais</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(2,'entregas',this)"><span class="dq-opt-txt">🚚 Entregas/frete</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(2,'numeros',this)"><span class="dq-opt-txt">📊 Números/vendas</span><span class="dq-opt-check"></span></button>
+    </div>
+  </section>
+
+  <!-- PERGUNTA 3 -->
+  <section class="dq-step" data-step="3">
+    <span class="dq-back" onclick="dqBack()">‹ Voltar</span>
+    <div class="dq-q-eyebrow">Diagnóstico · 3 de 4</div>
+    <h1 class="dq-q-title">Quantas pessoas trabalham com você hoje?</h1>
+    <div class="dq-options">
+      <button class="dq-opt" onclick="dqAnswer(3,'so_eu',this)"><span class="dq-opt-txt">🙋 Só eu</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(3,'2a5',this)"><span class="dq-opt-txt">👥 2-5</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(3,'6a20',this)"><span class="dq-opt-txt">👥 6-20</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(3,'mais20',this)"><span class="dq-opt-txt">🏢 Mais de 20</span><span class="dq-opt-check"></span></button>
+    </div>
+  </section>
+
+  <!-- PERGUNTA 4 -->
+  <section class="dq-step" data-step="4">
+    <span class="dq-back" onclick="dqBack()">‹ Voltar</span>
+    <div class="dq-q-eyebrow">Diagnóstico · 4 de 4</div>
+    <h1 class="dq-q-title">Você já usa alguma ferramenta digital no negócio?</h1>
+    <div class="dq-options">
+      <button class="dq-opt" onclick="dqAnswer(4,'nenhuma',this)"><span class="dq-opt-txt">🚫 Nenhuma</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(4,'whatsapp',this)"><span class="dq-opt-txt">📲 Só WhatsApp/Instagram</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(4,'planilhas',this)"><span class="dq-opt-txt">📑 Planilhas</span><span class="dq-opt-check"></span></button>
+      <button class="dq-opt" onclick="dqAnswer(4,'erp',this)"><span class="dq-opt-txt">🖥️ Sistema de gestão (ERP/CRM)</span><span class="dq-opt-check"></span></button>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section class="dq-step" data-step="result">
+    <div class="dq-result-hero">
+      <div class="dq-result-badge">✓ Diagnóstico concluído</div>
+      <h1 class="dq-result-title">Seu workspace está pronto</h1>
+      <p class="dq-result-sub" id="dq-result-sub">Baseado no que você nos contou, separamos as ferramentas mais relevantes pro seu negócio.</p>
+    </div>
+    <div class="dq-tools" id="dq-tools"></div>
+    <button class="dq-cta-main" onclick="alert('Aqui vamos criar sua conta e liberar o workspace com essas ferramentas já ativadas.')">Criar meu workspace grátis →</button>
+    <p class="dq-cta-sub">Sem cartão. Leva menos de 1 minuto.</p>
+    <div class="dq-consult-box" id="dq-consult-box" style="display:none">
+      <p>🏢 Negócios com mais de 20 pessoas costumam ganhar mais tempo com implantação guiada.</p>
+      <a class="dq-consult-btn" href="/consultoria.html">Prefere que a gente cuide disso para você? →</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- MODAL — detalhe de ferramenta -->
+<div class="mov" id="mtool"><div class="modal"><div class="mhdr"><div class="mtitle" id="mtool-title">Ferramenta</div><button class="mclose" onclick="closeM('mtool')">✕</button></div><div class="mbody"><div class="tool-tags" id="mtool-tags" style="margin-bottom:1rem"></div><p id="mtool-desc"></p><p style="margin-top:1.1rem;font-size:.76rem;color:var(--mt2)" id="mtool-plan"></p></div></div></div>
+
+<script>
+// ── ESTADO DO FLUXO ──
+const TOTAL_Q=4;
+const answers={};
+let currentStep=1;
+
+function dqGoTo(step){
+  document.querySelectorAll('.dq-step').forEach(s=>s.classList.remove('active'));
+  document.querySelector(`.dq-step[data-step="${step}"]`).classList.add('active');
+  currentStep=step;
+  dqUpdateProgress(step);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function dqUpdateProgress(step){
+  const wrap=document.getElementById('dq-progress-wrap');
+  if(step==='result'){wrap.style.display='none';return}
+  wrap.style.display='block';
+  const pct=Math.round((step/TOTAL_Q)*100);
+  document.getElementById('dq-progress-fill').style.width=pct+'%';
+  document.getElementById('dq-step-lbl').textContent=`Pergunta ${step} de ${TOTAL_Q}`;
+  document.getElementById('dq-step-pct').textContent=pct+'%';
+}
+function dqAnswer(q,value,el){
+  answers['q'+q]=value;
+  el.closest('.dq-options').querySelectorAll('.dq-opt').forEach(o=>o.classList.remove('sel'));
+  el.classList.add('sel');
+  setTimeout(()=>{
+    if(q<TOTAL_Q){ dqGoTo(q+1) } else { dqShowResult() }
+  },350);
+}
+function dqBack(){
+  if(currentStep>1) dqGoTo(currentStep-1);
+}
+
+// ── CATÁLOGO (mesmas 11 ferramentas da home) ──
+const TOOL_DB={
+  robotizap:{n:'Robotizap',tags:['Atendimento','IA'],d:'Responde clientes no WhatsApp automaticamente 24h',plan:'pro'},
+  hubfrete:{n:'Hub de Frete',tags:['Logística','IA'],d:'Compara frete de transportadoras em segundos',plan:'casual'},
+  precocerto:{n:'Preço Certo',tags:['Financeiro'],d:'Calcula o preço ideal considerando custo e concorrência',plan:'starter'},
+  fluxocaixa:{n:'Fluxo de Caixa Simples',tags:['Financeiro'],d:'Veja se o mês fecha no azul sem precisar de Excel',plan:'starter'},
+  calfiscal:{n:'Calendário Fiscal MEI/ME',tags:['Financeiro','Compliance'],d:'Nunca mais perca prazo de DAS ou declaração',plan:'casual'},
+  repescagem:{n:'Repescagem',tags:['Vendas','IA'],d:'Reative clientes inativos com mensagens personalizadas',plan:'pro'},
+  vitrine:{n:'Vitrine Virtual',tags:['Vendas'],d:'Catálogo de produtos pronto para Instagram e WhatsApp',plan:'casual'},
+  radar:{n:'Radar de Concorrência',tags:['Mercado','IA'],d:'Monitore preços e promoções da concorrência',plan:'pro'},
+  raiox:{n:'Raio-X do Negócio',tags:['Diagnóstico','IA'],d:'Descubra os 3 maiores gargalos do seu negócio em 5 minutos',plan:'starter'},
+  googleturbo:{n:'Google Turbo',tags:['Marketing','IA'],d:'Responde avaliações e sugere posts automaticamente',plan:'casual'},
+  contrato:{n:'Contrato Rápido',tags:['Jurídico'],d:'Gera contratos e recibos simples para pequenos negócios',plan:'starter'},
+};
+const PLAN_LABEL={starter:'Starter',casual:'Casual',pro:'Pro',business:'Business'};
+
+// ── LÓGICA DE RECOMENDAÇÃO (regras simples, sem IA — placeholder até plugar o agente consultor) ──
+const Q1_SCORE={
+  lojafisica:{vitrine:3,hubfrete:2,precocerto:1},
+  servico:{contrato:3,repescagem:2,robotizap:1},
+  restaurante:{vitrine:2,fluxocaixa:2,robotizap:1},
+  autonomo:{calfiscal:3,precocerto:2,contrato:1},
+  industria:{hubfrete:3,fluxocaixa:2,radar:1},
+};
+const Q2_SCORE={
+  atendimento:{robotizap:4,repescagem:1},
+  dinheiro:{precocerto:4,fluxocaixa:3},
+  conteudo:{googleturbo:4,vitrine:2},
+  entregas:{hubfrete:4},
+  numeros:{raiox:4,radar:2,fluxocaixa:1},
+};
+const Q3_SCORE={
+  so_eu:{raiox:1,contrato:1},
+  '2a5':{},
+  '6a20':{},
+  mais20:{radar:1},
+};
+const Q4_SCORE={
+  nenhuma:{vitrine:2,precocerto:1},
+  whatsapp:{robotizap:2,googleturbo:1},
+  planilhas:{fluxocaixa:2,raiox:1},
+  erp:{radar:2,repescagem:1},
+};
+const Q1_LABEL={lojafisica:'loja física/online',servico:'prestador de serviço',restaurante:'restaurante/alimentação',autonomo:'profissional autônomo',industria:'indústria/produção'};
+const Q2_LABEL={atendimento:'atendimento',dinheiro:'gastos e dinheiro',conteudo:'conteúdo e redes sociais',entregas:'entregas e frete',numeros:'números e vendas'};
+
+function dqRecommend(){
+  const scores={};
+  Object.keys(TOOL_DB).forEach(k=>scores[k]=0);
+  [[Q1_SCORE,answers.q1],[Q2_SCORE,answers.q2],[Q3_SCORE,answers.q3],[Q4_SCORE,answers.q4]].forEach(([table,ans])=>{
+    const s=table[ans]||{};
+    Object.keys(s).forEach(k=>scores[k]+=s[k]);
+  });
+  return Object.keys(scores).sort((a,b)=>scores[b]-scores[a]).slice(0,3);
+}
+
+function dqRenderToolCard(key){
+  const t=TOOL_DB[key];
+  const tagsHtml=t.tags.map(tag=>`<span class="tool-tag${tag==='IA'?' ia':''}">${tag}</span>`).join('');
+  return `<div class="tool-card">
+    <span class="tool-plan ${t.plan}">${PLAN_LABEL[t.plan]}</span>
+    <div class="tool-tags">${tagsHtml}</div>
+    <div class="tool-name">${t.n}</div>
+    <p class="tool-desc">${t.d}</p>
+    <div class="tool-btns">
+      <button class="tool-btn-solid" onclick="alert('Ferramenta ativada no seu workspace (demo).')">Usar agora</button>
+      <button class="tool-btn-ghost" onclick="openToolModal('${key}')">Ver como funciona</button>
+    </div>
+  </div>`;
+}
+
+function dqShowResult(){
+  const recs=dqRecommend();
+  document.getElementById('dq-tools').innerHTML=recs.map(dqRenderToolCard).join('');
+  document.getElementById('dq-result-sub').innerHTML=`Você nos contou que é <strong>${Q1_LABEL[answers.q1]}</strong> e que o que mais trava seu crescimento hoje é <strong>${Q2_LABEL[answers.q2]}</strong>. Por isso, começamos por aqui:`;
+  document.getElementById('dq-consult-box').style.display = answers.q3==='mais20' ? 'block' : 'none';
+  dqGoTo('result');
+}
+
+// ── MODAL ──
+function openM(id){document.getElementById(id).classList.add('op')}
+function closeM(id){document.getElementById(id).classList.remove('op')}
+document.querySelectorAll('.mov').forEach(o=>o.addEventListener('click',function(e){if(e.target===this)this.classList.remove('op')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.mov.op').forEach(m=>m.classList.remove('op'))});
+function openToolModal(key){
+  const t=TOOL_DB[key];
+  document.getElementById('mtool-title').textContent=t.n;
+  document.getElementById('mtool-tags').innerHTML=t.tags.map(tag=>`<span class="tool-tag${tag==='IA'?' ia':''}">${tag}</span>`).join('');
+  document.getElementById('mtool-desc').textContent=t.d;
+  document.getElementById('mtool-plan').textContent='Disponível a partir do plano '+PLAN_LABEL[t.plan];
+  openM('mtool');
+}
+</script>
+</body>
+</html>
